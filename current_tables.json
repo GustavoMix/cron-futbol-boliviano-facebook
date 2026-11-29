@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-11-28T18:02:47.790763Z",
+  "generated_at": "2026-11-29T00:18:29.625523Z",
   "policy": "datos vigentes; fases KO solo confirman clasificados cuando la serie ida/vuelta terminó; escudo real o bandera-país como fallback",
   "assets_policy": "club_logo > country_flag > none",
   "team_assets": {
@@ -546,7 +546,7 @@
         "source_name": "Wikipedia - División Profesional 2026",
         "scope": "bolivia",
         "competition": "division_profesional",
-        "scraped_at": "2026-11-28T18:00:46.845725Z",
+        "scraped_at": "2026-11-29T00:17:14.899532Z",
         "extra": {
           "header": [
             "Fecha",
@@ -3717,7 +3717,7 @@
             [
               "Fecha 27",
               "GV San José",
-              "–",
+              "2 – 3",
               "Real Potosí",
               "Jesús Bermúdez",
               "28 de noviembre",
@@ -3732,7 +3732,7 @@
             [
               "Fecha 27",
               "Guabirá",
-              "–",
+              "0 – 2",
               "Universitario de Vinto",
               "Gilberto Parada",
               "28 de noviembre",
@@ -4664,7 +4664,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-11-28T18:00:46.506436Z",
+        "scraped_at": "2026-11-29T00:17:14.526005Z",
         "source_id": "wikipedia_division_profesional",
         "source_name": "Wikipedia - División Profesional 2026",
         "source_type": "encyclopedia",
@@ -4730,14 +4730,14 @@
             [
               "4",
               "Real Potosí",
-              "43",
-              "26",
-              "11",
+              "46",
+              "27",
+              "12",
               "10",
               "5",
-              "33",
-              "18",
-              "+15",
+              "36",
+              "20",
+              "+16",
               "Fase 1 de Copa Libertadores"
             ],
             [
@@ -4783,13 +4783,13 @@
               "8",
               "Guabirá",
               "36",
-              "26",
+              "27",
               "10",
               "6",
-              "10",
+              "11",
               "43",
-              "50",
-              "− 7",
+              "52",
+              "− 9",
               "Primera fase de Copa Sudamericana [ b ]"
             ],
             [
@@ -4833,6 +4833,19 @@
             ],
             [
               "12",
+              "Universitario de Vinto",
+              "28",
+              "27",
+              "8",
+              "4",
+              "15",
+              "37",
+              "49",
+              "− 12",
+              ""
+            ],
+            [
+              "13",
               "San Antonio Bulo Bulo",
               "27",
               "26",
@@ -4842,19 +4855,6 @@
               "28",
               "53",
               "− 25",
-              ""
-            ],
-            [
-              "13",
-              "Universitario de Vinto",
-              "25",
-              "26",
-              "7",
-              "4",
-              "15",
-              "35",
-              "49",
-              "− 14",
               ""
             ],
             [
@@ -4887,13 +4887,13 @@
               "16",
               "GV San José",
               "20",
-              "26",
+              "27",
               "4",
               "8",
-              "14",
-              "30",
-              "50",
-              "− 20",
+              "15",
+              "32",
+              "53",
+              "− 21",
               "Descenso de categoría"
             ]
           ],
@@ -4910,8 +4910,8 @@
             "https://promediosinfo.com/imgs/min/16x16x15702.png.pagespeed.ic.1mTMh1dKmw.png",
             "https://promediosinfo.com/imgs/min/16x16x20252.png.pagespeed.ic.xKzClSxIxa.png",
             "https://fbf.com.bo/wp-content/uploads/2025/12/1-4-400x400.png",
-            "https://promediosinfo.com/imgs/min/16x16x17760.png.pagespeed.ic.P_DIGvD9hC.png",
             "https://promediosinfo.com/imgs/min/16x16x17762.png.pagespeed.ic.F7ig11QhTN.png",
+            "https://promediosinfo.com/imgs/min/16x16x17760.png.pagespeed.ic.P_DIGvD9hC.png",
             "https://promediosinfo.com/imgs/min/16x16x17743.png.pagespeed.ic.qMqbGh1HDk.png",
             "https://fbf.com.bo/wp-content/uploads/2025/12/1-6-400x400.png",
             "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Escudo_GV_Club_Deportivo_San_Jos%C3%A9_PNG.png/250px-Escudo_GV_Club_Deportivo_San_Jos%C3%A9_PNG.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
@@ -4934,8 +4934,8 @@
             "Chuquisaca",
             "Bolivia",
             "Santa Cruz",
-            "Bolivia",
             "Cochabamba",
+            "Bolivia",
             "La Paz",
             "Tarija",
             "Bolivia"
@@ -4974,7 +4974,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-11-28T17:58:02.427232Z",
+        "scraped_at": "2026-11-29T00:14:49.253989Z",
         "source_id": "promediosinfo_bolivia",
         "source_name": "Promedios Info - Liga Boliviana",
         "source_type": "aggregator",
@@ -5156,7 +5156,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-11-28T17:58:02.430435Z",
+        "scraped_at": "2026-11-29T00:14:49.258850Z",
         "source_id": "promediosinfo_bolivia",
         "source_name": "Promedios Info - Liga Boliviana",
         "source_type": "aggregator",
@@ -5317,7 +5317,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-11-28T18:00:46.925048Z",
+        "scraped_at": "2026-11-29T00:17:14.980415Z",
         "source_id": "wikipedia_division_profesional",
         "source_name": "Wikipedia - División Profesional 2026",
         "source_type": "encyclopedia",
@@ -5597,7 +5597,7 @@
         "source_name": "Wikipedia - Copa Bolivia 2026",
         "scope": "bolivia",
         "competition": "copa_division_profesional",
-        "scraped_at": "2026-11-28T18:00:47.251349Z",
+        "scraped_at": "2026-11-29T00:17:15.570968Z",
         "extra": {
           "header": [
             "Fecha",
@@ -6783,7 +6783,7 @@
         "source_name": "Series — Serie A + Series — Serie B + Series — Serie C + Series — Serie D",
         "scope": "bolivia",
         "competition": "copa_division_profesional",
-        "scraped_at": "2026-11-28T18:00:47.179492Z",
+        "scraped_at": "2026-11-29T00:17:15.474769Z",
         "extra": {
           "rows": [
             [
@@ -7097,7 +7097,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-11-28T18:00:47.359624Z",
+        "scraped_at": "2026-11-29T00:17:15.710794Z",
         "source_id": "wikipedia_copa_bolivia",
         "source_name": "Wikipedia - Copa Bolivia 2026",
         "source_type": "encyclopedia",
@@ -7130,7 +7130,7 @@
         "source_name": "Wikipedia - Copa Libertadores 2026",
         "scope": "conmebol",
         "competition": "libertadores",
-        "scraped_at": "2026-11-28T18:00:49.218972Z",
+        "scraped_at": "2026-11-29T00:17:17.999434Z",
         "extra": {
           "header": [
             "Fecha",
@@ -7571,7 +7571,7 @@
             [
               "Final",
               "Palmeiras",
-              "vs.",
+              "1:0 (0:0)",
               "Estudiantes (LP)",
               "Estadio Centenario , Montevideo",
               "28 de noviembre, 17:00 ( UTC-3 )",
@@ -7657,7 +7657,7 @@
         "source_name": "Wikipedia - Copa Libertadores 2026",
         "scope": "conmebol",
         "competition": "libertadores",
-        "scraped_at": "2026-11-28T18:00:49.218972Z",
+        "scraped_at": "2026-11-29T00:17:17.999434Z",
         "extra": {
           "rows": [
             [
@@ -8129,7 +8129,7 @@
         }
       },
       "top_scorers": {
-        "id": "705d10fa2472ae2f0ca5",
+        "id": "c7e19d97bef05bd9b392",
         "kind": "top_scorers",
         "title": "Goleadores",
         "text": "",
@@ -8139,7 +8139,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-11-28T18:00:48.849658Z",
+        "scraped_at": "2026-11-29T00:17:17.517177Z",
         "source_id": "wikipedia_libertadores",
         "source_name": "Wikipedia - Copa Libertadores 2026",
         "source_type": "encyclopedia",
@@ -8192,7 +8192,7 @@
         "published_display": ""
       },
       "assists": {
-        "id": "75a6489c7a490bb4af83",
+        "id": "af0f6deb4bbc2ef4b562",
         "kind": "assists",
         "title": "Asistentes",
         "text": "",
@@ -8202,7 +8202,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-11-28T18:00:48.862561Z",
+        "scraped_at": "2026-11-29T00:17:17.532241Z",
         "source_id": "wikipedia_libertadores",
         "source_name": "Wikipedia - Copa Libertadores 2026",
         "source_type": "encyclopedia",
@@ -8263,7 +8263,7 @@
         "source_name": "Wikipedia - Copa Libertadores 2026",
         "scope": "conmebol",
         "competition": "libertadores",
-        "scraped_at": "2026-11-28T18:00:49.218972Z",
+        "scraped_at": "2026-11-29T00:17:17.999434Z",
         "extra": {
           "rows": [
             [
@@ -8741,7 +8741,7 @@
         "source_name": "Grupo A + Grupo B + Grupo C + Grupo D + Grupo E + Grupo F + Grupo G + Grupo H",
         "scope": "conmebol",
         "competition": "libertadores",
-        "scraped_at": "2026-11-28T18:00:48.367772Z",
+        "scraped_at": "2026-11-29T00:17:16.931681Z",
         "extra": {
           "rows": [
             [
@@ -9259,7 +9259,7 @@
         "source_name": "Wikipedia - Copa Sudamericana 2026",
         "scope": "conmebol",
         "competition": "sudamericana",
-        "scraped_at": "2026-11-28T18:00:51.670624Z",
+        "scraped_at": "2026-11-29T00:17:20.891560Z",
         "extra": {
           "header": [
             "Fecha",
@@ -10058,7 +10058,7 @@
         "source_name": "Wikipedia - Copa Sudamericana 2026",
         "scope": "conmebol",
         "competition": "sudamericana",
-        "scraped_at": "2026-11-28T18:00:51.670624Z",
+        "scraped_at": "2026-11-29T00:17:20.891560Z",
         "extra": {
           "rows": [
             [
@@ -10540,7 +10540,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-11-28T18:00:50.987916Z",
+        "scraped_at": "2026-11-29T00:17:20.103461Z",
         "source_id": "wikipedia_sudamericana",
         "source_name": "Wikipedia - Copa Sudamericana 2026",
         "source_type": "encyclopedia",
@@ -10624,7 +10624,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-11-28T18:00:51.002462Z",
+        "scraped_at": "2026-11-29T00:17:20.119755Z",
         "source_id": "wikipedia_sudamericana",
         "source_name": "Wikipedia - Copa Sudamericana 2026",
         "source_type": "encyclopedia",
@@ -10697,7 +10697,7 @@
         "source_name": "Wikipedia - Copa Sudamericana 2026",
         "scope": "conmebol",
         "competition": "sudamericana",
-        "scraped_at": "2026-11-28T18:00:51.670624Z",
+        "scraped_at": "2026-11-29T00:17:20.891560Z",
         "extra": {
           "rows": [
             [
@@ -11175,7 +11175,7 @@
         "source_name": "Grupo A + Grupo B + Grupo C + Grupo D + Grupo E + Grupo F + Grupo G + Grupo H",
         "scope": "conmebol",
         "competition": "sudamericana",
-        "scraped_at": "2026-11-28T18:00:50.190495Z",
+        "scraped_at": "2026-11-29T00:17:19.190791Z",
         "extra": {
           "rows": [
             [
@@ -11697,7 +11697,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-11-28T17:58:49.767798Z",
+        "scraped_at": "2026-11-29T00:15:18.483413Z",
         "source_id": "lostiempos_deportes",
         "source_name": "Los Tiempos - Deportes",
         "source_type": "media",
@@ -11709,32 +11709,32 @@
         "extra": {
           "rows": [
             [
-              "1 Hallan arsenales de armas de fuego y 11.200 proyectiles en Santa Cruz Ver más",
-              "2 Choferes exigen anular el alza del diésel a Bs 20,57 para instalar el diálogo Ver más"
+              "1 Perú ofrece salida portuaria a Bolivia Ver más",
+              "2 Viva Wow Plus Ver más"
             ],
             [
-              "3 Bolivia exportó 458.000 toneladas de quinua y acumuló $us 1.411 millones entre 2010 y 2025 Ver más",
-              "4 Nexocorp y BNB sellan alianza para ofrecer 10% de descuento todos los viernes en Farmacorp y Amarket Ver más"
+              "3 Paz propone al Perú corredores Amazónico y Andino Ver más",
+              "4 Policía gasifica la marcha de la COD y maestros en Cochabamba Ver más"
             ],
             [
-              "5 Elecciones en España: migración, vivienda y un país partido en dos Ver más",
-              "6 Avances en sostenibilidad: impulsan la transformación de procesos productivos en simposio internacional Ver más"
+              "5 Obispos de Bolivia se reúnen con León XIV Ver más",
+              "6 Fiscal de La Paz niega favoritismo en el caso de presunto cuoteo Ver más"
             ],
             [
-              "7 Los Tiempos recibe el Tunari de Oro 2026 como “Mejor Periódico de Cochabamba” Ver más",
-              "8 Un cívico y una diputada revelan que son amedrentados por hacer denuncias Ver más"
+              "7 Aprehenden a exdirector de la Felcn por presuntos vínculos con Marset y Mariaca Ver más",
+              "8 Casi la mitad de los vuelos de BoA están demorados Ver más"
             ],
             [
-              "9 La Policía secuestra dinamita, fulminantes y dinero a usarse en marcha de la COB y pide \"no incitar a la violencia\" Ver más",
-              "10 COB, maestros, mineros y campesinos ratifican marcha; el Gobierno advierte Ver más"
+              "9 Daroca estima que el diésel tendrá otro precio el lunes Ver más",
+              "10 Argollo dice que la COB tiene propuestas para educación y minería Ver más"
             ]
           ],
           "logos": [
-            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/11/27/armas_en_scrz_cdpsc.jpg?itok=A_d1QckK",
-            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/11/27/quinua.jpg?itok=aYrj7HuR",
-            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/11/27/2_mu_1_zuma.jpg?itok=SVoGATMm",
-            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/11/28/los_tiempos_premio_tunari_ed_ok.jpg?itok=mxP1Avvr",
-            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/11/27/policia.jpg?itok=EpJsGo_Z"
+            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/11/27/paz_y_keiko-abi.jpg?itok=H814N6TA",
+            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/11/27/corredores_paz_y_fuji_en_lima.jpg?itok=BXf6ZcDY",
+            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/11/27/visita_leon_vat_media.jpg?itok=7l3WrC_s",
+            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/11/27/lito_comandante_felcn_rrss.jpg.jpeg?itok=wHH4dm5V",
+            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/11/27/camiones_diesel_miercoles_25-11-dj.jpg?itok=IpIviLwZ"
           ],
           "strong_standings": false,
           "row_groups": null,

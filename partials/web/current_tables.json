@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-11-29T17:30:38.839677Z",
+  "generated_at": "2026-11-29T23:48:51.293806Z",
   "policy": "datos vigentes; fases KO solo confirman clasificados cuando la serie ida/vuelta terminó; escudo real o bandera-país como fallback",
   "assets_policy": "club_logo > country_flag > none",
   "team_assets": {
@@ -546,7 +546,7 @@
         "source_name": "Wikipedia - División Profesional 2026",
         "scope": "bolivia",
         "competition": "division_profesional",
-        "scraped_at": "2026-11-29T17:29:36.665616Z",
+        "scraped_at": "2026-11-29T23:46:56.671161Z",
         "extra": {
           "header": [
             "Fecha",
@@ -3762,7 +3762,7 @@
             [
               "Fecha 27",
               "Aurora",
-              "–",
+              "2 – 1",
               "The Strongest",
               "Félix Capriles",
               "29 de noviembre",
@@ -4664,7 +4664,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-11-29T17:29:36.414999Z",
+        "scraped_at": "2026-11-29T23:46:56.221308Z",
         "source_id": "wikipedia_division_profesional",
         "source_name": "Wikipedia - División Profesional 2026",
         "source_type": "encyclopedia",
@@ -4718,13 +4718,13 @@
               "3",
               "The Strongest",
               "51",
-              "26",
+              "27",
               "15",
               "6",
-              "5",
-              "50",
-              "29",
-              "+21",
+              "6",
+              "51",
+              "31",
+              "+20",
               "Fase 2 de Copa Libertadores [ a ]"
             ],
             [
@@ -4755,6 +4755,19 @@
             ],
             [
               "6",
+              "Aurora",
+              "42",
+              "27",
+              "10",
+              "12",
+              "5",
+              "40",
+              "34",
+              "+6",
+              "Primera fase de Copa Sudamericana [ b ]"
+            ],
+            [
+              "7",
               "Nacional Potosí",
               "39",
               "27",
@@ -4764,19 +4777,6 @@
               "47",
               "34",
               "+13",
-              "Primera fase de Copa Sudamericana [ b ]"
-            ],
-            [
-              "7",
-              "Aurora",
-              "39",
-              "26",
-              "9",
-              "12",
-              "5",
-              "38",
-              "33",
-              "+5",
               "Primera fase de Copa Sudamericana [ b ]"
             ],
             [
@@ -4904,8 +4904,8 @@
             "https://fbf.com.bo/wp-content/uploads/2025/12/1-11-400x400.png",
             "https://promediosinfo.com/imgs/min/16x16x3708.png.pagespeed.ic.GheyjPKFjT.png",
             "https://promediosinfo.com/imgs/min/16x16x3707.png.pagespeed.ic.1mTMh1dKmw.png",
-            "https://fbf.com.bo/wp-content/uploads/2025/12/1-9-400x400.png",
             "https://fbf.com.bo/wp-content/uploads/2025/12/1-2-400x400.png",
+            "https://fbf.com.bo/wp-content/uploads/2025/12/1-9-400x400.png",
             "https://promediosinfo.com/imgs/min/16x16x3704.png.pagespeed.ic.uodDwE8_eS.png",
             "https://promediosinfo.com/imgs/min/16x16x15702.png.pagespeed.ic.1mTMh1dKmw.png",
             "https://promediosinfo.com/imgs/min/16x16x20252.png.pagespeed.ic.xKzClSxIxa.png",
@@ -4928,8 +4928,8 @@
             "La Paz",
             "Potos",
             "Santa Cruz",
-            "Potos",
             "Cochabamba",
+            "Potos",
             "Santa Cruz",
             "Chuquisaca",
             "Bolivia",
@@ -4974,7 +4974,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-11-29T17:27:20.653730Z",
+        "scraped_at": "2026-11-29T23:44:10.186420Z",
         "source_id": "promediosinfo_bolivia",
         "source_name": "Promedios Info - Liga Boliviana",
         "source_type": "aggregator",
@@ -5156,7 +5156,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-11-29T17:27:20.655936Z",
+        "scraped_at": "2026-11-29T23:44:10.191121Z",
         "source_id": "promediosinfo_bolivia",
         "source_name": "Promedios Info - Liga Boliviana",
         "source_type": "aggregator",
@@ -5317,7 +5317,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-11-29T17:29:36.722368Z",
+        "scraped_at": "2026-11-29T23:46:56.764608Z",
         "source_id": "wikipedia_division_profesional",
         "source_name": "Wikipedia - División Profesional 2026",
         "source_type": "encyclopedia",
@@ -5597,7 +5597,7 @@
         "source_name": "Wikipedia - Copa Bolivia 2026",
         "scope": "bolivia",
         "competition": "copa_division_profesional",
-        "scraped_at": "2026-11-29T17:29:37.041008Z",
+        "scraped_at": "2026-11-29T23:46:57.272506Z",
         "extra": {
           "header": [
             "Fecha",
@@ -6783,7 +6783,7 @@
         "source_name": "Series — Serie A + Series — Serie B + Series — Serie C + Series — Serie D",
         "scope": "bolivia",
         "competition": "copa_division_profesional",
-        "scraped_at": "2026-11-29T17:29:36.992338Z",
+        "scraped_at": "2026-11-29T23:46:57.174109Z",
         "extra": {
           "rows": [
             [
@@ -7097,7 +7097,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-11-29T17:29:37.112323Z",
+        "scraped_at": "2026-11-29T23:46:57.414441Z",
         "source_id": "wikipedia_copa_bolivia",
         "source_name": "Wikipedia - Copa Bolivia 2026",
         "source_type": "encyclopedia",
@@ -7130,7 +7130,7 @@
         "source_name": "Wikipedia - Copa Libertadores 2026",
         "scope": "conmebol",
         "competition": "libertadores",
-        "scraped_at": "2026-11-29T17:29:38.864489Z",
+        "scraped_at": "2026-11-29T23:46:59.910439Z",
         "extra": {
           "header": [
             "Fecha",
@@ -7657,7 +7657,7 @@
         "source_name": "Wikipedia - Copa Libertadores 2026",
         "scope": "conmebol",
         "competition": "libertadores",
-        "scraped_at": "2026-11-29T17:29:38.864489Z",
+        "scraped_at": "2026-11-29T23:46:59.910439Z",
         "extra": {
           "rows": [
             [
@@ -8139,7 +8139,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-11-29T17:29:38.526865Z",
+        "scraped_at": "2026-11-29T23:46:59.377912Z",
         "source_id": "wikipedia_libertadores",
         "source_name": "Wikipedia - Copa Libertadores 2026",
         "source_type": "encyclopedia",
@@ -8202,7 +8202,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-11-29T17:29:38.538217Z",
+        "scraped_at": "2026-11-29T23:46:59.395214Z",
         "source_id": "wikipedia_libertadores",
         "source_name": "Wikipedia - Copa Libertadores 2026",
         "source_type": "encyclopedia",
@@ -8263,7 +8263,7 @@
         "source_name": "Wikipedia - Copa Libertadores 2026",
         "scope": "conmebol",
         "competition": "libertadores",
-        "scraped_at": "2026-11-29T17:29:38.864489Z",
+        "scraped_at": "2026-11-29T23:46:59.910439Z",
         "extra": {
           "rows": [
             [
@@ -8741,7 +8741,7 @@
         "source_name": "Grupo A + Grupo B + Grupo C + Grupo D + Grupo E + Grupo F + Grupo G + Grupo H",
         "scope": "conmebol",
         "competition": "libertadores",
-        "scraped_at": "2026-11-29T17:29:38.105308Z",
+        "scraped_at": "2026-11-29T23:46:58.736524Z",
         "extra": {
           "rows": [
             [
@@ -9259,7 +9259,7 @@
         "source_name": "Wikipedia - Copa Sudamericana 2026",
         "scope": "conmebol",
         "competition": "sudamericana",
-        "scraped_at": "2026-11-29T17:29:41.018601Z",
+        "scraped_at": "2026-11-29T23:47:03.117912Z",
         "extra": {
           "header": [
             "Fecha",
@@ -10058,7 +10058,7 @@
         "source_name": "Wikipedia - Copa Sudamericana 2026",
         "scope": "conmebol",
         "competition": "sudamericana",
-        "scraped_at": "2026-11-29T17:29:41.018601Z",
+        "scraped_at": "2026-11-29T23:47:03.117912Z",
         "extra": {
           "rows": [
             [
@@ -10540,7 +10540,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-11-29T17:29:40.454684Z",
+        "scraped_at": "2026-11-29T23:47:02.222096Z",
         "source_id": "wikipedia_sudamericana",
         "source_name": "Wikipedia - Copa Sudamericana 2026",
         "source_type": "encyclopedia",
@@ -10624,7 +10624,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-11-29T17:29:40.466392Z",
+        "scraped_at": "2026-11-29T23:47:02.240816Z",
         "source_id": "wikipedia_sudamericana",
         "source_name": "Wikipedia - Copa Sudamericana 2026",
         "source_type": "encyclopedia",
@@ -10697,7 +10697,7 @@
         "source_name": "Wikipedia - Copa Sudamericana 2026",
         "scope": "conmebol",
         "competition": "sudamericana",
-        "scraped_at": "2026-11-29T17:29:41.018601Z",
+        "scraped_at": "2026-11-29T23:47:03.117912Z",
         "extra": {
           "rows": [
             [
@@ -11175,7 +11175,7 @@
         "source_name": "Grupo A + Grupo B + Grupo C + Grupo D + Grupo E + Grupo F + Grupo G + Grupo H",
         "scope": "conmebol",
         "competition": "sudamericana",
-        "scraped_at": "2026-11-29T17:29:39.824338Z",
+        "scraped_at": "2026-11-29T23:47:01.192010Z",
         "extra": {
           "rows": [
             [
@@ -11697,7 +11697,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-11-29T17:27:43.407935Z",
+        "scraped_at": "2026-11-29T23:44:59.799764Z",
         "source_id": "lostiempos_deportes",
         "source_name": "Los Tiempos - Deportes",
         "source_type": "media",
@@ -11709,32 +11709,32 @@
         "extra": {
           "rows": [
             [
-              "1 Envían a Chonchoro a feminicida de Pamela y piden investigar a juez que lo liberó de El Abra Ver más",
-              "2 Dictan detención preventiva para dos brasileños por el crimen de Jason Chagas en Cochabamba Ver más"
+              "1 Fiscalía activa investigación contra Beller por el caso Mariaca y la vinculan con Marset Ver más",
+              "2 Palmeiras se impone ante Estudiantes y conquista la Copa Libertadores 2026 Ver más"
             ],
             [
-              "3 Fiscalía activa investigación contra Beller por el caso Mariaca y la vinculan con Marset Ver más",
-              "4 Obispos de Bolivia comparten la realidad del país ante el Papa León XIV en su visita Ad Límina Ver más"
+              "3 Obispos de Bolivia comparten la realidad del país ante el Papa León XIV en su visita Ad Límina Ver más",
+              "4 Llega la primera aeronave para reforzar BoA Ver más"
             ],
             [
               "5 Clases, títulos de bachiller e inscripciones: lo que deben saber los padres para el cierre escolar 2026 Ver más",
-              "6 Tunari de Oro 2026 entregó 39 galardones a medios, periodistas y medios digitales Ver más"
+              "6 Irán dice que petrolero \"infractor\" se incendió tras impactar contra minas al este del estrecho de Ormuz Ver más"
             ],
             [
-              "7 Wilstermann se consagra campeón de la AFC tras vencer 2-1 a Tiquipaya FC Ver más",
-              "8 Wilstermann levanta la copa de campeón de la AFC y se desata la alegría Ver más"
+              "7 Tunari de Oro 2026 entregó 39 galardones a medios, periodistas y medios digitales Ver más",
+              "8 Tráfico de “pegas” daña imagen de Paz y del gobierno Ver más"
             ],
             [
-              "9 Hallan una tonelada de marihuana en una casa en Uyuni, en Potosí Ver más",
-              ""
+              "9 Wilstermann se consagra campeón de la AFC tras vencer 2-1 a Tiquipaya FC Ver más",
+              "10 Cuoteo laboral, un mal enquistado en el poder político Ver más"
             ]
           ],
           "logos": [
-            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/11/28/feminidio_pamela_ed_va.jpg?itok=SIMxYUoE",
             "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/11/24/beller_declaracion.jpg?itok=hIySYlEt",
+            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/11/28/papa_sacerdotes_virgen_ed_ok_va.jpg?itok=rSf7e4tx",
             "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2013/10/28/505289.jpg?itok=qdl3BaFe",
-            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/11/28/inshot_20261128_213814790.jpg?itok=8XxFzkTo",
-            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/11/28/marihuana_potosi_ok.jpg?itok=SnKsCCar"
+            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/11/28/soto_red_uno_ed_va.jpg?itok=K0zOf4uO",
+            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/11/28/inshot_20261128_213814790.jpg?itok=8XxFzkTo"
           ],
           "strong_standings": false,
           "row_groups": null,

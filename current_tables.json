@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-03T09:57:21.479560Z",
+  "generated_at": "2026-12-04T07:08:09.303254Z",
   "policy": "datos vigentes; fases KO solo confirman clasificados cuando la serie ida/vuelta terminó; escudo real o bandera-país como fallback",
   "assets_policy": "club_logo > country_flag > none",
   "team_assets": {
@@ -546,7 +546,7 @@
         "source_name": "Wikipedia - División Profesional 2026",
         "scope": "bolivia",
         "competition": "division_profesional",
-        "scraped_at": "2026-12-03T09:55:34.670493Z",
+        "scraped_at": "2026-12-04T07:07:00.948877Z",
         "extra": {
           "header": [
             "Fecha",
@@ -3897,7 +3897,7 @@
             [
               "Fecha 28",
               "San Antonio Bulo Bulo",
-              "–",
+              "2 – 1",
               "GV San José",
               "Félix Capriles",
               "3 de diciembre",
@@ -3912,7 +3912,7 @@
             [
               "Fecha 28",
               "Aurora",
-              "–",
+              "1 – 1",
               "Independiente Petrolero",
               "Félix Capriles",
               "3 de diciembre",
@@ -4046,72 +4046,12 @@
             ],
             [
               "Fecha 30",
-              "San Antonio Bulo Bulo",
-              "–",
-              "Bolívar",
-              "Félix Capriles",
-              "A determinar",
-              "A determinar",
-              "https://promediosinfo.com/imgs/min/16x16x17760.png.pagespeed.ic.P_DIGvD9hC.png",
-              "https://fbf.com.bo/wp-content/uploads/2025/12/1-3-400x400.png",
-              "Bolivia",
-              "La Paz",
-              "club_logo",
-              "club_logo"
-            ],
-            [
-              "Fecha 30",
-              "GV San José",
-              "–",
-              "Independiente Petrolero",
-              "Jesús Bermúdez",
-              "A determinar",
-              "A determinar",
-              "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Escudo_GV_Club_Deportivo_San_Jos%C3%A9_PNG.png/250px-Escudo_GV_Club_Deportivo_San_Jos%C3%A9_PNG.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-              "https://promediosinfo.com/imgs/min/16x16x15702.png.pagespeed.ic.1mTMh1dKmw.png",
-              "Bolivia",
-              "Chuquisaca",
-              "club_logo",
-              "club_logo"
-            ],
-            [
-              "Fecha 30",
-              "Real Potosí",
-              "–",
-              "Always Ready",
-              "Víctor Agustín Ugarte",
-              "A determinar",
-              "A determinar",
-              "https://promediosinfo.com/imgs/min/16x16x3708.png.pagespeed.ic.GheyjPKFjT.png",
-              "https://fbf.com.bo/wp-content/uploads/2025/12/1-1-400x400.png",
-              "Potos",
-              "Bolivia",
-              "club_logo",
-              "club_logo"
-            ],
-            [
-              "Fecha 30",
-              "ABB",
-              "–",
-              "Nacional Potosí",
-              "Municipal de El Alto",
-              "A determinar",
-              "A determinar",
-              "https://promediosinfo.com/imgs/min/16x16x17743.png.pagespeed.ic.qMqbGh1HDk.png",
-              "https://fbf.com.bo/wp-content/uploads/2025/12/1-9-400x400.png",
-              "La Paz",
-              "Potos",
-              "club_logo",
-              "club_logo"
-            ],
-            [
-              "Fecha 30",
               "The Strongest",
               "–",
               "Guabirá",
-              "Hernando Siles",
-              "A determinar",
-              "A determinar",
+              "Hernando SIles",
+              "11 de diciembre",
+              "18:30",
               "https://fbf.com.bo/wp-content/uploads/2025/12/1-11-400x400.png",
               "https://promediosinfo.com/imgs/min/16x16x3704.png.pagespeed.ic.uodDwE8_eS.png",
               "La Paz",
@@ -4125,8 +4065,8 @@
               "–",
               "Blooming",
               "Félix Capriles",
-              "A determinar",
-              "A determinar",
+              "11 de diciembre",
+              "18:30",
               "https://fbf.com.bo/wp-content/uploads/2025/12/1-2-400x400.png",
               "https://fbf.com.bo/wp-content/uploads/2025/12/1-4-400x400.png",
               "Cochabamba",
@@ -4136,12 +4076,57 @@
             ],
             [
               "Fecha 30",
+              "Oriente Petrolero",
+              "–",
+              "Real Oruro",
+              "Ramón Aguilera Costas",
+              "11 de diciembre",
+              "20:30",
+              "https://promediosinfo.com/imgs/min/16x16x3707.png.pagespeed.ic.1mTMh1dKmw.png",
+              "https://promediosinfo.com/imgs/min/16x16x20252.png.pagespeed.ic.xKzClSxIxa.png",
+              "Santa Cruz",
+              "Bolivia",
+              "club_logo",
+              "club_logo"
+            ],
+            [
+              "Fecha 30",
+              "GV San José",
+              "–",
+              "Independiente Petrolero",
+              "Jesús Bermúdez",
+              "12 de diciembre",
+              "15:00",
+              "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Escudo_GV_Club_Deportivo_San_Jos%C3%A9_PNG.png/250px-Escudo_GV_Club_Deportivo_San_Jos%C3%A9_PNG.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "https://promediosinfo.com/imgs/min/16x16x15702.png.pagespeed.ic.1mTMh1dKmw.png",
+              "Bolivia",
+              "Chuquisaca",
+              "club_logo",
+              "club_logo"
+            ],
+            [
+              "Fecha 30",
+              "ABB",
+              "–",
+              "Nacional Potosí",
+              "Municipal de El Alto",
+              "12 de diciembre",
+              "15:00",
+              "https://promediosinfo.com/imgs/min/16x16x17743.png.pagespeed.ic.qMqbGh1HDk.png",
+              "https://fbf.com.bo/wp-content/uploads/2025/12/1-9-400x400.png",
+              "La Paz",
+              "Potos",
+              "club_logo",
+              "club_logo"
+            ],
+            [
+              "Fecha 30",
               "Real Tomayapo",
               "–",
               "Universitario de Vinto",
               "IV Centenario",
-              "A determinar",
-              "A determinar",
+              "12 de diciembre",
+              "15:00",
               "https://fbf.com.bo/wp-content/uploads/2025/12/1-6-400x400.png",
               "https://promediosinfo.com/imgs/min/16x16x17762.png.pagespeed.ic.F7ig11QhTN.png",
               "Tarija",
@@ -4151,15 +4136,30 @@
             ],
             [
               "Fecha 30",
-              "Oriente Petrolero",
+              "San Antonio Bulo Bulo",
               "–",
-              "Real Oruro",
-              "Ramón Aguilera Costas",
-              "A determinar",
-              "A determinar",
-              "https://promediosinfo.com/imgs/min/16x16x3707.png.pagespeed.ic.1mTMh1dKmw.png",
-              "https://promediosinfo.com/imgs/min/16x16x20252.png.pagespeed.ic.xKzClSxIxa.png",
-              "Santa Cruz",
+              "Bolívar",
+              "Félix Capriles",
+              "13 de diciembre",
+              "16:00",
+              "https://promediosinfo.com/imgs/min/16x16x17760.png.pagespeed.ic.P_DIGvD9hC.png",
+              "https://fbf.com.bo/wp-content/uploads/2025/12/1-3-400x400.png",
+              "Bolivia",
+              "La Paz",
+              "club_logo",
+              "club_logo"
+            ],
+            [
+              "Fecha 30",
+              "Real Potosí",
+              "–",
+              "Always Ready",
+              "Víctor Agustín Ugarte",
+              "13 de diciembre",
+              "16:00",
+              "https://promediosinfo.com/imgs/min/16x16x3708.png.pagespeed.ic.GheyjPKFjT.png",
+              "https://fbf.com.bo/wp-content/uploads/2025/12/1-1-400x400.png",
+              "Potos",
               "Bolivia",
               "club_logo",
               "club_logo"
@@ -4398,14 +4398,14 @@
             "Potos",
             "Santa Cruz",
             "Chuquisaca",
-            "Bolivia",
-            "Bolivia",
-            "Potos",
-            "La Paz",
             "La Paz",
             "Cochabamba",
+            "Santa Cruz",
+            "Bolivia",
+            "La Paz",
             "Tarija",
-            "Santa Cruz"
+            "Bolivia",
+            "Potos"
           ],
           "away_countries": [
             "Bolivia",
@@ -4640,13 +4640,13 @@
             "Bolivia",
             "Potos",
             "La Paz",
-            "La Paz",
-            "Chuquisaca",
+            "Santa Cruz",
+            "Santa Cruz",
             "Bolivia",
+            "Chuquisaca",
             "Potos",
-            "Santa Cruz",
-            "Santa Cruz",
             "Cochabamba",
+            "La Paz",
             "Bolivia"
           ],
           "selected_as_current": true,
@@ -4664,7 +4664,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-03T09:55:34.299796Z",
+        "scraped_at": "2026-12-04T07:07:00.576111Z",
         "source_id": "wikipedia_division_profesional",
         "source_name": "Wikipedia - División Profesional 2026",
         "source_type": "encyclopedia",
@@ -4742,6 +4742,19 @@
             ],
             [
               "5",
+              "Aurora",
+              "43",
+              "28",
+              "10",
+              "13",
+              "5",
+              "41",
+              "35",
+              "+6",
+              "Primera fase de Copa Sudamericana [ b ]"
+            ],
+            [
+              "6",
               "Oriente Petrolero",
               "42",
               "28",
@@ -4751,19 +4764,6 @@
               "45",
               "40",
               "+5",
-              "Primera fase de Copa Sudamericana [ b ]"
-            ],
-            [
-              "6",
-              "Aurora",
-              "42",
-              "27",
-              "10",
-              "12",
-              "5",
-              "40",
-              "34",
-              "+6",
               "Primera fase de Copa Sudamericana [ b ]"
             ],
             [
@@ -4795,13 +4795,13 @@
             [
               "9",
               "Independiente Petrolero",
-              "34",
-              "27",
+              "35",
+              "28",
               "9",
-              "7",
+              "8",
               "11",
-              "38",
-              "45",
+              "39",
+              "46",
               "− 7",
               ""
             ],
@@ -4847,14 +4847,14 @@
             [
               "13",
               "San Antonio Bulo Bulo",
-              "27",
-              "27",
-              "8",
+              "30",
+              "28",
+              "9",
               "3",
               "16",
-              "28",
-              "55",
-              "− 27",
+              "30",
+              "56",
+              "− 26",
               ""
             ],
             [
@@ -4887,13 +4887,13 @@
               "16",
               "GV San José",
               "20",
-              "27",
+              "28",
               "4",
               "8",
-              "15",
-              "32",
-              "53",
-              "− 21",
+              "16",
+              "33",
+              "55",
+              "− 22",
               "Descenso de categoría"
             ]
           ],
@@ -4903,8 +4903,8 @@
             "https://fbf.com.bo/wp-content/uploads/2025/12/1-1-400x400.png",
             "https://fbf.com.bo/wp-content/uploads/2025/12/1-11-400x400.png",
             "https://promediosinfo.com/imgs/min/16x16x3708.png.pagespeed.ic.GheyjPKFjT.png",
-            "https://promediosinfo.com/imgs/min/16x16x3707.png.pagespeed.ic.1mTMh1dKmw.png",
             "https://fbf.com.bo/wp-content/uploads/2025/12/1-2-400x400.png",
+            "https://promediosinfo.com/imgs/min/16x16x3707.png.pagespeed.ic.1mTMh1dKmw.png",
             "https://fbf.com.bo/wp-content/uploads/2025/12/1-9-400x400.png",
             "https://promediosinfo.com/imgs/min/16x16x3704.png.pagespeed.ic.uodDwE8_eS.png",
             "https://promediosinfo.com/imgs/min/16x16x15702.png.pagespeed.ic.1mTMh1dKmw.png",
@@ -4927,8 +4927,8 @@
             "Bolivia",
             "La Paz",
             "Potos",
-            "Santa Cruz",
             "Cochabamba",
+            "Santa Cruz",
             "Potos",
             "Santa Cruz",
             "Chuquisaca",
@@ -4974,7 +4974,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-03T09:51:57.526087Z",
+        "scraped_at": "2026-12-04T07:04:30.067086Z",
         "source_id": "promediosinfo_bolivia",
         "source_name": "Promedios Info - Liga Boliviana",
         "source_type": "aggregator",
@@ -4994,7 +4994,7 @@
             [
               "1",
               "E. Triverio (Always Ready)",
-              "21",
+              "22",
               "1"
             ],
             [
@@ -5022,16 +5022,16 @@
               "1"
             ],
             [
-              "6",
+              "5",
+              "D. Romero (Bolívar)",
+              "10",
+              "4"
+            ],
+            [
+              "7",
               "D. Lom (The Strongest)",
               "9",
               "2"
-            ],
-            [
-              "6",
-              "D. Romero (Bolívar)",
-              "9",
-              "3"
             ],
             [
               "8",
@@ -5053,6 +5053,12 @@
             ],
             [
               "11",
+              "T. Tobar (Nacional Potosí)",
+              "7",
+              "0"
+            ],
+            [
+              "11",
               "N. Roldán (Oriente Petrolero)",
               "7",
               "0"
@@ -5065,7 +5071,19 @@
             ],
             [
               "11",
+              "J. Godoy (Always Ready)",
+              "7",
+              "1"
+            ],
+            [
+              "11",
               "H. Rodríguez (Universitario de Vinto)",
+              "7",
+              "2"
+            ],
+            [
+              "11",
+              "D. Villalba (Nacional Potosí)",
               "7",
               "2"
             ],
@@ -5082,32 +5100,14 @@
               "3"
             ],
             [
-              "16",
+              "11",
+              "J. Arrascaita (The Strongest)",
+              "7",
+              "4"
+            ],
+            [
+              "20",
               "M. Cauteruccio (Bolívar)",
-              "6",
-              "0"
-            ],
-            [
-              "16",
-              "T. Tobar (Nacional Potosí)",
-              "6",
-              "0"
-            ],
-            [
-              "16",
-              "G. Peredo (Guabirá)",
-              "6",
-              "0"
-            ],
-            [
-              "16",
-              "M. Rangel (Aurora)",
-              "6",
-              "0"
-            ],
-            [
-              "16",
-              "R. Eguez (Real Tomayapo)",
               "6",
               "0"
             ]
@@ -5119,21 +5119,21 @@
             "https://promediosinfo.com/imgs/min/16x16x22266.png.pagespeed.ic.ixZhq1Z0YT.png",
             "https://promediosinfo.com/imgs/min/16x16x17743.png.pagespeed.ic.qMqbGh1HDk.png",
             "https://promediosinfo.com/imgs/min/16x16x3708.png.pagespeed.ic.GheyjPKFjT.png",
-            "https://promediosinfo.com/imgs/min/16x16x3711.png.pagespeed.ic.0-cv3QuKi8.png",
             "https://promediosinfo.com/imgs/min/16x16x3702.png.pagespeed.ic.DeVBSbILJj.png",
+            "https://promediosinfo.com/imgs/min/16x16x3711.png.pagespeed.ic.0-cv3QuKi8.png",
             "https://promediosinfo.com/imgs/min/16x16x3707.png.pagespeed.ic.1mTMh1dKmw.png",
             "https://promediosinfo.com/imgs/min/16x16x3711.png.pagespeed.ic.0-cv3QuKi8.png",
             "https://promediosinfo.com/imgs/min/16x16x17760.png.pagespeed.ic.P_DIGvD9hC.png",
+            "https://promediosinfo.com/imgs/min/16x16x3706.png.pagespeed.ic.szHEoV78x9.png",
             "https://promediosinfo.com/imgs/min/16x16x3707.png.pagespeed.ic.1mTMh1dKmw.png",
             "https://promediosinfo.com/imgs/min/16x16x3702.png.pagespeed.ic.DeVBSbILJj.png",
+            "https://promediosinfo.com/imgs/min/16x16x3700.png.pagespeed.ic.LFpLxGxQfS.png",
             "https://promediosinfo.com/imgs/min/16x16x17762.png.pagespeed.ic.F7ig11QhTN.png",
+            "https://promediosinfo.com/imgs/min/16x16x3706.png.pagespeed.ic.szHEoV78x9.png",
             "https://promediosinfo.com/imgs/min/16x16x3637.png.pagespeed.ic.l1svMNblCI.png",
             "https://promediosinfo.com/imgs/min/16x16x3708.png.pagespeed.ic.GheyjPKFjT.png",
-            "https://promediosinfo.com/imgs/min/16x16x3702.png.pagespeed.ic.DeVBSbILJj.png",
-            "https://promediosinfo.com/imgs/min/16x16x3706.png.pagespeed.ic.szHEoV78x9.png",
-            "https://promediosinfo.com/imgs/min/16x16x3704.png.pagespeed.ic.uodDwE8_eS.png",
-            "https://promediosinfo.com/imgs/min/16x16x3637.png.pagespeed.ic.l1svMNblCI.png",
-            "https://promediosinfo.com/imgs/min/16x16x15708.png.pagespeed.ic.iJddW0Thm_.png"
+            "https://promediosinfo.com/imgs/min/16x16x3711.png.pagespeed.ic.0-cv3QuKi8.png",
+            "https://promediosinfo.com/imgs/min/16x16x3702.png.pagespeed.ic.DeVBSbILJj.png"
           ],
           "strong_standings": false,
           "row_groups": null,
@@ -5156,7 +5156,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-03T09:51:57.530742Z",
+        "scraped_at": "2026-12-04T07:04:30.071724Z",
         "source_id": "promediosinfo_bolivia",
         "source_name": "Promedios Info - Liga Boliviana",
         "source_type": "aggregator",
@@ -5184,92 +5184,92 @@
             ],
             [
               "3",
-              "R. Ramallo (Aurora)",
-              "6"
+              "C. Rodriguez (Always Ready)",
+              "7"
             ],
             [
               "4",
-              "A. Torrico (Nacional Potosí)",
+              "A. Estacio (The Strongest)",
               "6"
             ],
             [
               "5",
-              "G. Sotomayor (The Strongest)",
+              "R. Ramallo (Aurora)",
               "6"
             ],
             [
               "6",
-              "J. Rojas (Real Potosí)",
+              "G. Sotomayor (The Strongest)",
               "6"
             ],
             [
               "7",
-              "C. Melgar (Bolívar)",
+              "A. Torrico (Nacional Potosí)",
               "6"
             ],
             [
               "8",
-              "R. Hinojosa (Blooming)",
+              "J. Rojas (Real Potosí)",
               "6"
             ],
             [
               "9",
+              "C. Melgar (Bolívar)",
+              "6"
+            ],
+            [
+              "10",
+              "R. Hinojosa (Blooming)",
+              "6"
+            ],
+            [
+              "11",
               "Felipe Fajardo Juan (ABB)",
               "5"
             ],
             [
-              "10",
-              "A. Estacio (The Strongest)",
-              "5"
-            ],
-            [
-              "11",
-              "M. Núñez (Nacional Potosí)",
-              "5"
-            ],
-            [
               "12",
-              "J. Lovera (Oriente Petrolero)",
+              "R. Matheus (Bolívar)",
               "5"
             ],
             [
               "13",
-              "J. Torrico (Aurora)",
+              "J. Lovera (Oriente Petrolero)",
               "5"
             ],
             [
               "14",
-              "M. Calero (Gualberto Villarroel SJ)",
+              "M. Núñez (Nacional Potosí)",
               "5"
             ],
             [
               "15",
-              "C. Rodriguez (Always Ready)",
+              "J. Torrico (Aurora)",
               "5"
             ],
             [
               "16",
-              "S. Torres (Independiente Petrolero)",
+              "M. Calero (Gualberto Villarroel SJ)",
               "5"
             ],
             [
               "17",
+              "S. Torres (Independiente Petrolero)",
+              "5"
+            ],
+            [
+              "18",
+              "Ó. Baldomar (Nacional Potosí)",
+              "5"
+            ],
+            [
+              "19",
               "L. Figueroa (ABB)",
               "4"
             ],
             [
-              "18",
-              "R. Matheus (Bolívar)",
-              "4"
-            ],
-            [
-              "19",
-              "M. Ortiz (Aurora)",
-              "4"
-            ],
-            [
               "20",
-              "A. Chumacero (ABB)",
+              "M. Ortiz (Aurora)",
               "4"
             ]
           ],
@@ -5277,24 +5277,24 @@
             "",
             "https://promediosinfo.com/imgs/min/16x16x3700.png.pagespeed.ic.LFpLxGxQfS.png",
             "https://promediosinfo.com/imgs/min/16x16x3704.png.pagespeed.ic.uodDwE8_eS.png",
-            "https://promediosinfo.com/imgs/min/16x16x3637.png.pagespeed.ic.l1svMNblCI.png",
-            "https://promediosinfo.com/imgs/min/16x16x3706.png.pagespeed.ic.szHEoV78x9.png",
+            "https://promediosinfo.com/imgs/min/16x16x3700.png.pagespeed.ic.LFpLxGxQfS.png",
             "https://promediosinfo.com/imgs/min/16x16x3711.png.pagespeed.ic.0-cv3QuKi8.png",
+            "https://promediosinfo.com/imgs/min/16x16x3637.png.pagespeed.ic.l1svMNblCI.png",
+            "https://promediosinfo.com/imgs/min/16x16x3711.png.pagespeed.ic.0-cv3QuKi8.png",
+            "https://promediosinfo.com/imgs/min/16x16x3706.png.pagespeed.ic.szHEoV78x9.png",
             "https://promediosinfo.com/imgs/min/16x16x3708.png.pagespeed.ic.GheyjPKFjT.png",
             "https://promediosinfo.com/imgs/min/16x16x3702.png.pagespeed.ic.DeVBSbILJj.png",
             "https://promediosinfo.com/imgs/min/16x16x3701.png.pagespeed.ic.HewCJdbGZm.png",
             "https://promediosinfo.com/imgs/min/16x16x17743.png.pagespeed.ic.qMqbGh1HDk.png",
-            "https://promediosinfo.com/imgs/min/16x16x3711.png.pagespeed.ic.0-cv3QuKi8.png",
-            "https://promediosinfo.com/imgs/min/16x16x3706.png.pagespeed.ic.szHEoV78x9.png",
+            "https://promediosinfo.com/imgs/min/16x16x3702.png.pagespeed.ic.DeVBSbILJj.png",
             "https://promediosinfo.com/imgs/min/16x16x3707.png.pagespeed.ic.1mTMh1dKmw.png",
+            "https://promediosinfo.com/imgs/min/16x16x3706.png.pagespeed.ic.szHEoV78x9.png",
             "https://promediosinfo.com/imgs/min/16x16x3637.png.pagespeed.ic.l1svMNblCI.png",
             "https://promediosinfo.com/imgs/min/16x16x22266.png.pagespeed.ic.ixZhq1Z0YT.png",
-            "https://promediosinfo.com/imgs/min/16x16x3700.png.pagespeed.ic.LFpLxGxQfS.png",
             "https://promediosinfo.com/imgs/min/16x16x15702.png.pagespeed.ic.1mTMh1dKmw.png",
+            "https://promediosinfo.com/imgs/min/16x16x3706.png.pagespeed.ic.szHEoV78x9.png",
             "https://promediosinfo.com/imgs/min/16x16x17743.png.pagespeed.ic.qMqbGh1HDk.png",
-            "https://promediosinfo.com/imgs/min/16x16x3702.png.pagespeed.ic.DeVBSbILJj.png",
-            "https://promediosinfo.com/imgs/min/16x16x3637.png.pagespeed.ic.l1svMNblCI.png",
-            "https://promediosinfo.com/imgs/min/16x16x17743.png.pagespeed.ic.qMqbGh1HDk.png"
+            "https://promediosinfo.com/imgs/min/16x16x3637.png.pagespeed.ic.l1svMNblCI.png"
           ],
           "strong_standings": false,
           "row_groups": null,
@@ -5317,7 +5317,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-03T09:55:34.749880Z",
+        "scraped_at": "2026-12-04T07:07:01.029244Z",
         "source_id": "wikipedia_division_profesional",
         "source_name": "Wikipedia - División Profesional 2026",
         "source_type": "encyclopedia",
@@ -5597,7 +5597,7 @@
         "source_name": "Wikipedia - Copa Bolivia 2026",
         "scope": "bolivia",
         "competition": "copa_division_profesional",
-        "scraped_at": "2026-12-03T09:55:35.409588Z",
+        "scraped_at": "2026-12-04T07:07:01.443382Z",
         "extra": {
           "header": [
             "Fecha",
@@ -6783,7 +6783,7 @@
         "source_name": "Series — Serie A + Series — Serie B + Series — Serie C + Series — Serie D",
         "scope": "bolivia",
         "competition": "copa_division_profesional",
-        "scraped_at": "2026-12-03T09:55:35.316325Z",
+        "scraped_at": "2026-12-04T07:07:01.349356Z",
         "extra": {
           "rows": [
             [
@@ -7097,7 +7097,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-03T09:55:35.544523Z",
+        "scraped_at": "2026-12-04T07:07:01.578364Z",
         "source_id": "wikipedia_copa_bolivia",
         "source_name": "Wikipedia - Copa Bolivia 2026",
         "source_type": "encyclopedia",
@@ -7130,7 +7130,7 @@
         "source_name": "Wikipedia - Copa Libertadores 2026",
         "scope": "conmebol",
         "competition": "libertadores",
-        "scraped_at": "2026-12-03T09:55:37.764352Z",
+        "scraped_at": "2026-12-04T07:07:03.797566Z",
         "extra": {
           "header": [
             "Fecha",
@@ -7657,7 +7657,7 @@
         "source_name": "Wikipedia - Copa Libertadores 2026",
         "scope": "conmebol",
         "competition": "libertadores",
-        "scraped_at": "2026-12-03T09:55:37.764352Z",
+        "scraped_at": "2026-12-04T07:07:03.797566Z",
         "extra": {
           "rows": [
             [
@@ -8139,7 +8139,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-03T09:55:37.305438Z",
+        "scraped_at": "2026-12-04T07:07:03.313764Z",
         "source_id": "wikipedia_libertadores",
         "source_name": "Wikipedia - Copa Libertadores 2026",
         "source_type": "encyclopedia",
@@ -8202,7 +8202,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-03T09:55:37.320442Z",
+        "scraped_at": "2026-12-04T07:07:03.328913Z",
         "source_id": "wikipedia_libertadores",
         "source_name": "Wikipedia - Copa Libertadores 2026",
         "source_type": "encyclopedia",
@@ -8263,7 +8263,7 @@
         "source_name": "Wikipedia - Copa Libertadores 2026",
         "scope": "conmebol",
         "competition": "libertadores",
-        "scraped_at": "2026-12-03T09:55:37.764352Z",
+        "scraped_at": "2026-12-04T07:07:03.797566Z",
         "extra": {
           "rows": [
             [
@@ -8741,7 +8741,7 @@
         "source_name": "Grupo A + Grupo B + Grupo C + Grupo D + Grupo E + Grupo F + Grupo G + Grupo H",
         "scope": "conmebol",
         "competition": "libertadores",
-        "scraped_at": "2026-12-03T09:55:36.745666Z",
+        "scraped_at": "2026-12-04T07:07:02.749224Z",
         "extra": {
           "rows": [
             [
@@ -9259,7 +9259,7 @@
         "source_name": "Wikipedia - Copa Sudamericana 2026",
         "scope": "conmebol",
         "competition": "sudamericana",
-        "scraped_at": "2026-12-03T09:55:41.065746Z",
+        "scraped_at": "2026-12-04T07:07:06.664510Z",
         "extra": {
           "header": [
             "Fecha",
@@ -10058,7 +10058,7 @@
         "source_name": "Wikipedia - Copa Sudamericana 2026",
         "scope": "conmebol",
         "competition": "sudamericana",
-        "scraped_at": "2026-12-03T09:55:41.065746Z",
+        "scraped_at": "2026-12-04T07:07:06.664510Z",
         "extra": {
           "rows": [
             [
@@ -10540,7 +10540,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-03T09:55:40.243273Z",
+        "scraped_at": "2026-12-04T07:07:05.865079Z",
         "source_id": "wikipedia_sudamericana",
         "source_name": "Wikipedia - Copa Sudamericana 2026",
         "source_type": "encyclopedia",
@@ -10624,7 +10624,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-03T09:55:40.261638Z",
+        "scraped_at": "2026-12-04T07:07:05.881447Z",
         "source_id": "wikipedia_sudamericana",
         "source_name": "Wikipedia - Copa Sudamericana 2026",
         "source_type": "encyclopedia",
@@ -10697,7 +10697,7 @@
         "source_name": "Wikipedia - Copa Sudamericana 2026",
         "scope": "conmebol",
         "competition": "sudamericana",
-        "scraped_at": "2026-12-03T09:55:41.065746Z",
+        "scraped_at": "2026-12-04T07:07:06.664510Z",
         "extra": {
           "rows": [
             [
@@ -11175,7 +11175,7 @@
         "source_name": "Grupo A + Grupo B + Grupo C + Grupo D + Grupo E + Grupo F + Grupo G + Grupo H",
         "scope": "conmebol",
         "competition": "sudamericana",
-        "scraped_at": "2026-12-03T09:55:39.315851Z",
+        "scraped_at": "2026-12-04T07:07:04.971701Z",
         "extra": {
           "rows": [
             [
@@ -11697,7 +11697,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-03T09:52:34.801144Z",
+        "scraped_at": "2026-12-04T07:05:05.566443Z",
         "source_id": "lostiempos_deportes",
         "source_name": "Los Tiempos - Deportes",
         "source_type": "media",
@@ -11709,32 +11709,32 @@
         "extra": {
           "rows": [
             [
-              "1 Tercer día de paro de los choferes, el transporte es irregular y no hay diálogo a la vista Ver más",
-              "2 Se celebra el 1er foro empresarial del Mercosur y la UE Ver más"
+              "1 ABC restablece transitabilidad en vía antigua Cochabamba-Santa Cruz Ver más",
+              "2 El grupo Konata se atribuye la filtración de datos de 300.000 universitarios en Santa Cruz Ver más"
             ],
             [
-              "3 Muere Warren Buffett, uno de los inversores más exitosos de la historia Ver más",
-              "4 Choferes aceptan dialogar con Gobierno el viernes en Santa Cruz Ver más"
+              "3 Mazamorras afecta a dos comunidades rurales de Sucre Ver más",
+              "4 El exministro Reymi Ferreira declara ante la Fiscalía por el caso radares Ver más"
             ],
             [
-              "5 Victoria de la derecha cambia alianzas de España en Latinoamérica Ver más",
-              "6 Tras críticas, ya opera el primer avión alquilado de BoA Ver más"
+              "5 Transporte pesado paceño reanuda sus servicios tras firmar preacuerdo con el Gobierno Ver más",
+              "6 Comisión de Diputados priorizará la Ley de Inversiones y prevé aprobarla hasta este viernes Ver más"
             ],
             [
-              "7 Diésel: Se alarga el paro ante negativa del Gobierno de abrogar el decreto Ver más",
-              "8 Expulsan a 2 criminales brasileños que habrían estado planificando una acción armada Ver más"
+              "7 Controlan filtraciones que inundaron la Feria Navideña en la Fexco Ver más",
+              "8 Zapatero es citado a declarar por presunta intermediación con autoridades de Bolivia Ver más"
             ],
             [
-              "9 Sectores cuestionan fórmula para fijar precio del diésel y JP plantea soluciones Ver más",
-              "10 Lara ofrece un proveedor directo con mejor precio para el combustible Ver más"
+              "9 Gobierno y Cadetran llegan a un acuerdo para debatir sobre un precio fijo para el diésel Ver más",
+              "10 Incendio con explosiones arrasa planta petroquímica en Argentina Ver más"
             ]
           ],
           "logos": [
-            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/1/choferes.jpg?itok=IDkzT3YH",
-            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/2/warren.jpg?itok=Fwdihcr8",
-            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/2/2_mu_1_rrss_pp.jpg?itok=TJ3IBiS3",
-            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/2/3_tdd_1_red_digital.jpg?itok=UB1cfi4v",
-            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/2/4_tdd_1_lopezzzzzzzzzz.jpg?itok=mrwfBLlQ"
+            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/2/via_despejada_cbba_srz_abc_2-12-26.jpg?itok=qU3ORCqd",
+            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/2/mazamorra_en_caviri_sucre_sin_rodeos_2-12-26.jpg?itok=kccbDOZp",
+            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/2/preacuerdo_cametran_min_oopp_0.jpg?itok=KcUnRNdH",
+            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/2/fexco_inundada.jpg?itok=En3mbzTP",
+            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/3/za.jpg?itok=imfHzk-c"
           ],
           "strong_standings": false,
           "row_groups": null,

@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-04T16:44:07.620826Z",
+  "generated_at": "2026-12-04T23:43:03.635300Z",
   "architecture": "3 Facebook groups + 1 web group; feed editorial + fases KO verificadas por serie completa",
   "facebook_groups": [
     {
@@ -24,14 +24,14 @@
   ],
   "totals": {
     "facebook_items": 0,
-    "web_latest_items": 200,
-    "app_feed_items": 177
+    "web_latest_items": 198,
+    "app_feed_items": 184
   },
   "web": {
-    "generated_at": "2026-12-04T16:44:07.490878Z",
+    "generated_at": "2026-12-04T23:43:03.518321Z",
     "totals": {
-      "items_before_filter": 797,
-      "items_after_filter_dedupe": 545,
+      "items_before_filter": 822,
+      "items_after_filter_dedupe": 565,
       "web_sources_ok": 43,
       "web_sources_error": 6,
       "social_items": 0
@@ -47,7 +47,7 @@
       },
       {
         "source": "abi_deportes",
-        "error": "ConnectTimeout: HTTPSConnectionPool(host='abi.bo', port=443): Max retries exceeded with url: /category/noticas/deporte/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='abi.bo', port=443) at 0x71fd1aeb6c00>, 'Connection to abi.bo timed out. (connect timeout=25)'))"
+        "error": "ConnectTimeout: HTTPSConnectionPool(host='abi.bo', port=443): Max retries exceeded with url: /category/noticas/deporte/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='abi.bo', port=443) at 0x7c9709a5c890>, 'Connection to abi.bo timed out. (connect timeout=25)'))"
       },
       {
         "source": "conmebol_eliminatorias",

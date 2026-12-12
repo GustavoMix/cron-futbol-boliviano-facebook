@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-11T13:56:23.601361Z",
+  "generated_at": "2026-12-12T07:01:15.813662Z",
   "policy": "datos vigentes; fases KO solo confirman clasificados cuando la serie ida/vuelta terminó; escudo real o bandera-país como fallback",
   "assets_policy": "club_logo > country_flag > none",
   "team_assets": {
@@ -553,7 +553,7 @@
         "source_name": "Wikipedia - División Profesional 2026",
         "scope": "bolivia",
         "competition": "division_profesional",
-        "scraped_at": "2026-12-11T13:55:10.143356Z",
+        "scraped_at": "2026-12-12T06:59:33.391466Z",
         "extra": {
           "header": [
             "Fecha",
@@ -4054,9 +4054,9 @@
             [
               "Fecha 30",
               "The Strongest",
-              "–",
+              "1 – 2",
               "Guabirá",
-              "Hernando SIles",
+              "Hernando Siles",
               "11 de diciembre",
               "18:30",
               "https://fbf.com.bo/wp-content/uploads/2025/12/1-11-400x400.png",
@@ -4069,7 +4069,7 @@
             [
               "Fecha 30",
               "Aurora",
-              "–",
+              "2 – 1",
               "Blooming",
               "Félix Capriles",
               "11 de diciembre",
@@ -4084,7 +4084,7 @@
             [
               "Fecha 30",
               "Oriente Petrolero",
-              "–",
+              "2 – 1",
               "Real Oruro",
               "Ramón Aguilera Costas",
               "11 de diciembre",
@@ -4671,7 +4671,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-11T13:55:09.719859Z",
+        "scraped_at": "2026-12-12T06:59:33.017286Z",
         "source_id": "wikipedia_division_profesional",
         "source_name": "Wikipedia - División Profesional 2026",
         "source_type": "encyclopedia",
@@ -4725,13 +4725,13 @@
               "3",
               "The Strongest",
               "55",
-              "29",
+              "30",
               "16",
               "7",
-              "6",
-              "58",
-              "36",
-              "+22",
+              "7",
+              "59",
+              "38",
+              "+21",
               "Fase 2 de Copa Libertadores [ a ]"
             ],
             [
@@ -4749,6 +4749,32 @@
             ],
             [
               "5",
+              "Oriente Petrolero",
+              "46",
+              "30",
+              "13",
+              "7",
+              "10",
+              "47",
+              "41",
+              "+6",
+              "Primera fase de Copa Sudamericana [ b ]"
+            ],
+            [
+              "6",
+              "Aurora",
+              "46",
+              "30",
+              "11",
+              "13",
+              "6",
+              "44",
+              "38",
+              "+6",
+              "Primera fase de Copa Sudamericana [ b ]"
+            ],
+            [
+              "7",
               "Nacional Potosí",
               "43",
               "29",
@@ -4761,42 +4787,16 @@
               "Primera fase de Copa Sudamericana [ b ]"
             ],
             [
-              "6",
-              "Oriente Petrolero",
-              "43",
-              "29",
-              "12",
-              "7",
-              "10",
-              "45",
-              "40",
-              "+5",
-              "Primera fase de Copa Sudamericana [ b ]"
-            ],
-            [
-              "7",
-              "Aurora",
-              "43",
-              "29",
-              "10",
-              "13",
-              "6",
-              "42",
-              "37",
-              "+5",
-              "Primera fase de Copa Sudamericana [ b ]"
-            ],
-            [
               "8",
               "Guabirá",
-              "40",
-              "29",
-              "11",
+              "43",
+              "30",
+              "12",
               "7",
               "11",
-              "45",
-              "52",
-              "− 7",
+              "47",
+              "53",
+              "− 6",
               "Primera fase de Copa Sudamericana [ b ]"
             ],
             [
@@ -4816,13 +4816,13 @@
               "10",
               "Blooming",
               "34",
-              "29",
+              "30",
               "8",
               "10",
-              "11",
-              "35",
-              "39",
-              "− 4",
+              "12",
+              "36",
+              "41",
+              "− 5",
               ""
             ],
             [
@@ -4842,13 +4842,13 @@
               "12",
               "Real Oruro",
               "31",
-              "29",
+              "30",
               "9",
               "4",
-              "16",
-              "43",
-              "71",
-              "− 28",
+              "17",
+              "44",
+              "73",
+              "− 29",
               ""
             ],
             [
@@ -4910,9 +4910,9 @@
             "https://fbf.com.bo/wp-content/uploads/2025/12/1-1-400x400.png",
             "https://fbf.com.bo/wp-content/uploads/2025/12/1-11-400x400.png",
             "https://promediosinfo.com/imgs/min/16x16x3708.png.pagespeed.ic.GheyjPKFjT.png",
-            "https://fbf.com.bo/wp-content/uploads/2025/12/1-9-400x400.png",
             "https://promediosinfo.com/imgs/min/16x16x3707.png.pagespeed.ic.1mTMh1dKmw.png",
             "https://fbf.com.bo/wp-content/uploads/2025/12/1-2-400x400.png",
+            "https://fbf.com.bo/wp-content/uploads/2025/12/1-9-400x400.png",
             "https://promediosinfo.com/imgs/min/16x16x3704.png.pagespeed.ic.uodDwE8_eS.png",
             "https://promediosinfo.com/imgs/min/16x16x15702.png.pagespeed.ic.1mTMh1dKmw.png",
             "https://fbf.com.bo/wp-content/uploads/2025/12/1-4-400x400.png",
@@ -4934,9 +4934,9 @@
             "Bolivia",
             "La Paz",
             "Potos",
-            "Potos",
             "Santa Cruz",
             "Cochabamba",
+            "Potos",
             "Santa Cruz",
             "Chuquisaca",
             "Santa Cruz",
@@ -4981,7 +4981,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-11T13:52:16.936261Z",
+        "scraped_at": "2026-12-12T06:56:39.740240Z",
         "source_id": "promediosinfo_bolivia",
         "source_name": "Promedios Info - Liga Boliviana",
         "source_type": "aggregator",
@@ -5163,7 +5163,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-11T13:52:16.942372Z",
+        "scraped_at": "2026-12-12T06:56:39.744984Z",
         "source_id": "promediosinfo_bolivia",
         "source_name": "Promedios Info - Liga Boliviana",
         "source_type": "aggregator",
@@ -5324,7 +5324,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-11T13:55:10.239136Z",
+        "scraped_at": "2026-12-12T06:59:33.471454Z",
         "source_id": "wikipedia_division_profesional",
         "source_name": "Wikipedia - División Profesional 2026",
         "source_type": "encyclopedia",
@@ -5604,7 +5604,7 @@
         "source_name": "Wikipedia - Copa Bolivia 2026",
         "scope": "bolivia",
         "competition": "copa_division_profesional",
-        "scraped_at": "2026-12-11T13:55:10.690503Z",
+        "scraped_at": "2026-12-12T06:59:34.198815Z",
         "extra": {
           "header": [
             "Fecha",
@@ -6790,7 +6790,7 @@
         "source_name": "Series — Serie A + Series — Serie B + Series — Serie C + Series — Serie D",
         "scope": "bolivia",
         "competition": "copa_division_profesional",
-        "scraped_at": "2026-12-11T13:55:10.576145Z",
+        "scraped_at": "2026-12-12T06:59:34.103125Z",
         "extra": {
           "rows": [
             [
@@ -7104,7 +7104,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-11T13:55:10.856357Z",
+        "scraped_at": "2026-12-12T06:59:34.336284Z",
         "source_id": "wikipedia_copa_bolivia",
         "source_name": "Wikipedia - Copa Bolivia 2026",
         "source_type": "encyclopedia",
@@ -7137,7 +7137,7 @@
         "source_name": "Wikipedia - Copa Libertadores 2026",
         "scope": "conmebol",
         "competition": "libertadores",
-        "scraped_at": "2026-12-11T13:55:13.399095Z",
+        "scraped_at": "2026-12-12T06:59:36.773912Z",
         "extra": {
           "header": [
             "Fecha",
@@ -7664,7 +7664,7 @@
         "source_name": "Wikipedia - Copa Libertadores 2026",
         "scope": "conmebol",
         "competition": "libertadores",
-        "scraped_at": "2026-12-11T13:55:13.399095Z",
+        "scraped_at": "2026-12-12T06:59:36.773912Z",
         "extra": {
           "rows": [
             [
@@ -8146,7 +8146,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-11T13:55:12.890577Z",
+        "scraped_at": "2026-12-12T06:59:36.238639Z",
         "source_id": "wikipedia_libertadores",
         "source_name": "Wikipedia - Copa Libertadores 2026",
         "source_type": "encyclopedia",
@@ -8209,7 +8209,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-11T13:55:12.906672Z",
+        "scraped_at": "2026-12-12T06:59:36.255282Z",
         "source_id": "wikipedia_libertadores",
         "source_name": "Wikipedia - Copa Libertadores 2026",
         "source_type": "encyclopedia",
@@ -8270,7 +8270,7 @@
         "source_name": "Wikipedia - Copa Libertadores 2026",
         "scope": "conmebol",
         "competition": "libertadores",
-        "scraped_at": "2026-12-11T13:55:13.399095Z",
+        "scraped_at": "2026-12-12T06:59:36.773912Z",
         "extra": {
           "rows": [
             [
@@ -8748,7 +8748,7 @@
         "source_name": "Grupo A + Grupo B + Grupo C + Grupo D + Grupo E + Grupo F + Grupo G + Grupo H",
         "scope": "conmebol",
         "competition": "libertadores",
-        "scraped_at": "2026-12-11T13:55:12.283465Z",
+        "scraped_at": "2026-12-12T06:59:35.623466Z",
         "extra": {
           "rows": [
             [
@@ -9266,7 +9266,7 @@
         "source_name": "Wikipedia - Copa Sudamericana 2026",
         "scope": "conmebol",
         "competition": "sudamericana",
-        "scraped_at": "2026-12-11T13:55:16.808162Z",
+        "scraped_at": "2026-12-12T06:59:40.090073Z",
         "extra": {
           "header": [
             "Fecha",
@@ -10065,7 +10065,7 @@
         "source_name": "Wikipedia - Copa Sudamericana 2026",
         "scope": "conmebol",
         "competition": "sudamericana",
-        "scraped_at": "2026-12-11T13:55:16.808162Z",
+        "scraped_at": "2026-12-12T06:59:40.090073Z",
         "extra": {
           "rows": [
             [
@@ -10547,7 +10547,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-11T13:55:15.850227Z",
+        "scraped_at": "2026-12-12T06:59:39.148770Z",
         "source_id": "wikipedia_sudamericana",
         "source_name": "Wikipedia - Copa Sudamericana 2026",
         "source_type": "encyclopedia",
@@ -10631,7 +10631,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-11T13:55:15.870536Z",
+        "scraped_at": "2026-12-12T06:59:39.168335Z",
         "source_id": "wikipedia_sudamericana",
         "source_name": "Wikipedia - Copa Sudamericana 2026",
         "source_type": "encyclopedia",
@@ -10704,7 +10704,7 @@
         "source_name": "Wikipedia - Copa Sudamericana 2026",
         "scope": "conmebol",
         "competition": "sudamericana",
-        "scraped_at": "2026-12-11T13:55:16.808162Z",
+        "scraped_at": "2026-12-12T06:59:40.090073Z",
         "extra": {
           "rows": [
             [
@@ -11182,7 +11182,7 @@
         "source_name": "Grupo A + Grupo B + Grupo C + Grupo D + Grupo E + Grupo F + Grupo G + Grupo H",
         "scope": "conmebol",
         "competition": "sudamericana",
-        "scraped_at": "2026-12-11T13:55:14.761457Z",
+        "scraped_at": "2026-12-12T06:59:38.109028Z",
         "extra": {
           "rows": [
             [
@@ -11704,7 +11704,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-11T13:53:04.498768Z",
+        "scraped_at": "2026-12-12T06:57:31.557488Z",
         "source_id": "lostiempos_deportes",
         "source_name": "Los Tiempos - Deportes",
         "source_type": "media",
@@ -11716,32 +11716,32 @@
         "extra": {
           "rows": [
             [
-              "1 Crisis: Irán se encuentra en confinamiento público debido al brote de gripe y la escasez de gas Ver más",
-              "2 Paz califica el 2026 como “el año más duro” Ver más"
+              "1 Diputados aprueban en grande y en detalle la Ley de Inversiones y la remiten al Senado Ver más",
+              "2 FFAA estrenan Alto Mando: Ernesto Alfaro Palma asume como Comandante en Jefe Ver más"
             ],
             [
-              "3 La Autoridad Palestina pide forjar la \"paz de los valientes\" con el nuevo primer ministro israelí Gadi Eisenkot Ver más",
-              "4 Una norma de consenso guiará debate para elección de Fiscal Ver más"
+              "3 Paz se emociona por la aprobación de la Ley de Inversiones en Diputados y dice es un regalo para las regiones Ver más",
+              "4 Aprehenden a Carlos Spencer, presidente del Consejo de la Magistratura Ver más"
             ],
             [
-              "5 Verificadora detecta unos 3.000 bots que publican mensajes favorables al Gobierno Ver más",
-              "6 El fin de una era en Israel: Benjamin Netanyahu abandona el poder tras casi dos décadas de gobierno Ver más"
+              "5 Miguel Ángel Ortuño es elegido gobernador interino de Cochabamba por cinco días ante viaje de Loza a Argentina Ver más",
+              "6 Rescatan a 62 animales silvestres en El Alto y abren investigación fiscal Ver más"
             ],
             [
-              "7 Hallan armas y autos del grupo que intentó rescatar a capo del PCC Ver más",
-              "8 Lara arremete contra López por la elección del Fiscal General Ver más"
+              "7 Cae en Cochabamba el presunto líder de una banda criminal brasileña Ver más",
+              "8 Trump acuerda con Putin un alto el fuego navideño en Ucrania Ver más"
             ],
             [
-              "9 Gobierno cumple sentencia de la Corte IDH y reconoce responsabilidad estatal en caso Flores Bedregal Ver más",
-              "10 Marset denuncia desde la cárcel que policías le robaron joyas y dinero Ver más"
+              "9 Gadi Eisenkot se convierte en nuevo primer ministro de Israel Ver más",
+              "10 Senado aprueba en grande la ley de selección del fiscal general con el reloj en contra Ver más"
             ]
           ],
           "logos": [
-            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/10/2_mu_1_iranintlcom.jpg?itok=Tyq68NLn",
-            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/10/huss.jpg?itok=cKIn1cKk",
-            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/10/granja_de_bots_chequea.jpg?itok=sQMuMSpe",
-            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/10/7_se_1_el_deberrrrrrr.jpg?itok=QZpP_8nF",
-            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/10/flores.jpg?itok=DlnwGBLa"
+            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2025/10/15/diputados.jpg?itok=E2Prk1Ca",
+            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/10/paz_ano_duro_10-12-26_oprp.jpg?itok=jnnCTtvc",
+            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/10/ortuno.jpg?itok=0lHaAmxp",
+            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/11/brasileno_cbba_ed_ok.jpg?itok=m_WqodIE",
+            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/11/2_mu_1_xinhua.jpg?itok=2IEXAvQi"
           ],
           "strong_standings": false,
           "row_groups": null,

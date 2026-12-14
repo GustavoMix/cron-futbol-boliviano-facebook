@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-14T03:33:43.926584Z",
+  "generated_at": "2026-12-14T20:32:07.506272Z",
   "policy": "datos vigentes; fases KO solo confirman clasificados cuando la serie ida/vuelta terminó; escudo real o bandera-país como fallback",
   "assets_policy": "club_logo > country_flag > none",
   "team_assets": {
@@ -552,120 +552,6 @@
     }
   },
   "competitions": {
-    "general": {
-      "top_scorers": {
-        "id": "50b6adb300bc4ee41627",
-        "kind": "top_scorers",
-        "title": "Tabla de goleadores",
-        "text": "",
-        "url": "https://eldeber.com.bo/deportes",
-        "image_url": "",
-        "video_url": "",
-        "thumbnail_url": "",
-        "media_type": "none",
-        "published_at": null,
-        "scraped_at": "2026-12-14T03:29:25.432238Z",
-        "source_id": "eldeber_deportes",
-        "source_name": "EL DEBER - Deportes",
-        "source_type": "media",
-        "source_authority": 0.92,
-        "scope": "bolivia",
-        "competition": "general",
-        "rank_score": 0.74,
-        "stale": false,
-        "extra": {
-          "rows": [
-            {
-              "goals": 24,
-              "players_text": "en 30 partidos disputados. Además, celebró el título nacional con Always Ready, que se consagró campeón del torneo todos contra todos. Deportes Una mano, el VAR y una decisión de Ivo Méndez que hizo estallar a Bolívar Deportes Always Ready fue el mejor: 70 puntos y una diferencia de +58 Deportes De la ilusión a la frustración: Bolívar deja escapar el título en Cochabamba Deportes Always Ready se corona campeón de la Liga boliviana Deportes Una mano, el VAR y una decisión de Ivo Méndez que hizo e"
-            }
-          ],
-          "related_sources": [
-            {
-              "source_name": "DIEZ - Fútbol",
-              "url": "https://diez.bo/futbol",
-              "published_at": null
-            },
-            {
-              "source_name": "Goal.com (español)",
-              "url": "https://www.goal.com/es",
-              "published_at": null
-            }
-          ],
-          "selection_score": 0.954,
-          "selected_as_current": true,
-          "selection_reason": "prioriza fuente oficial/autoridad + tipo de tabla + cantidad de filas"
-        },
-        "published_date": "",
-        "published_display": ""
-      },
-      "standings": {
-        "id": "40be4379252eb9ba4c95",
-        "kind": "table",
-        "title": "Deportes",
-        "text": "",
-        "url": "https://www.lostiempos.com/deportes",
-        "image_url": "",
-        "video_url": "",
-        "thumbnail_url": "",
-        "media_type": "none",
-        "published_at": null,
-        "scraped_at": "2026-12-14T03:29:27.244505Z",
-        "source_id": "lostiempos_deportes",
-        "source_name": "Los Tiempos - Deportes",
-        "source_type": "media",
-        "source_authority": 0.9,
-        "scope": "bolivia",
-        "competition": "general",
-        "rank_score": 0.725,
-        "stale": false,
-        "extra": {
-          "rows": [
-            [
-              "1 Tarija reúne a cuatro países para impulsar la hidrovía Paraguay-Paraná Ver más",
-              "2 Diputados aprueba cuatro créditos por $us 1.345 millones Ver más"
-            ],
-            [
-              "3 Tigo Business y Cloudflare se alían para fortalecer la ciberseguridad de las empresas bolivianas Ver más",
-              "4 El Segip supera los 2,5 millones de cédulas y amplía la atención con brigadas y trámites digitales en 2026 Ver más"
-            ],
-            [
-              "5 Feria Navideña: creatividad y color marcan el decorado para el pesebre Ver más",
-              "6 Narcos de Brasil se refugian en Bolivia para delinquir Ver más"
-            ],
-            [
-              "7 De almeida, de capo de la mafia en brasil a prófugo en bolivia Ver más",
-              "8 Bolivia frente a las mafias: expulsar a los jefes no basta Ver más"
-            ],
-            [
-              "9 Los 104 contendientes al Óscar al Mejor Largometraje Ver más",
-              "10 Bolívar y Always Ready van por el título del fútbol nacional Ver más"
-            ]
-          ],
-          "logos": [
-            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/13/e51dda34-613c-4ff5-9c86-cb2b32d4b79a.jpg?itok=ba49nIjK",
-            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/13/5_eco_1.jpg?itok=AmmrULXr",
-            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/13/4_metro_1.jpg?itok=cM67W9I0",
-            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/13/1_esp_sicarios_2_policia_boliviana.jpg?itok=MZLyrOBH",
-            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/13/9_dc_cartelera_2.jpg?itok=42lOWTx1"
-          ],
-          "strong_standings": false,
-          "row_groups": null,
-          "related_sources": [
-            {
-              "source_name": "ERBOL - Deporte",
-              "url": "https://erbol.com.bo/deporte",
-              "published_at": null
-            }
-          ],
-          "selection_score": 0.92,
-          "selected_as_current": true,
-          "selection_reason": "única tabla de posiciones detectada para esta competición"
-        },
-        "published_date": "",
-        "published_display": ""
-      }
-    },
     "division_profesional": {
       "matches": {
         "kind": "matches",
@@ -674,7 +560,7 @@
         "source_name": "Wikipedia - División Profesional 2026",
         "scope": "bolivia",
         "competition": "division_profesional",
-        "scraped_at": "2026-12-14T03:31:44.808876Z",
+        "scraped_at": "2026-12-14T20:31:03.223871Z",
         "extra": {
           "header": [
             "Fecha",
@@ -4792,7 +4678,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-14T03:31:44.452627Z",
+        "scraped_at": "2026-12-14T20:31:02.973275Z",
         "source_id": "wikipedia_division_profesional",
         "source_name": "Wikipedia - División Profesional 2026",
         "source_type": "encyclopedia",
@@ -5092,7 +4978,7 @@
         "published_display": ""
       },
       "top_scorers": {
-        "id": "74e05c7487a457471437",
+        "id": "e1c4136eec649d05d8a1",
         "kind": "top_scorers",
         "title": "Primera División 2026",
         "text": "",
@@ -5102,7 +4988,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-14T03:29:00.050975Z",
+        "scraped_at": "2026-12-14T20:27:49.985869Z",
         "source_id": "promediosinfo_bolivia",
         "source_name": "Promedios Info - Liga Boliviana",
         "source_type": "aggregator",
@@ -5274,7 +5160,7 @@
         "published_display": ""
       },
       "assists": {
-        "id": "a2169321c1896963bea9",
+        "id": "8e14bafb0f83791514bf",
         "kind": "assists",
         "title": "Primera División 2026",
         "text": "",
@@ -5284,7 +5170,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-14T03:29:00.054888Z",
+        "scraped_at": "2026-12-14T20:27:49.987771Z",
         "source_id": "promediosinfo_bolivia",
         "source_name": "Promedios Info - Liga Boliviana",
         "source_type": "aggregator",
@@ -5303,7 +5189,7 @@
             [
               "1",
               "J. Amoroso (Always Ready)",
-              "15"
+              "16"
             ],
             [
               "2",
@@ -5313,7 +5199,7 @@
             [
               "3",
               "J. Maraude (Always Ready)",
-              "8"
+              "9"
             ],
             [
               "4",
@@ -5342,62 +5228,62 @@
             ],
             [
               "9",
-              "A. Torrico (Nacional Potosí)",
+              "J. Velásquez (Bolívar)",
               "6"
             ],
             [
               "10",
-              "H. Rojas (Real Potosí)",
+              "A. Torrico (Nacional Potosí)",
               "6"
             ],
             [
               "11",
-              "C. Melgar (Bolívar)",
+              "H. Rojas (Real Potosí)",
               "6"
             ],
             [
               "12",
-              "R. Hinojosa (Blooming)",
+              "C. Melgar (Bolívar)",
               "6"
             ],
             [
               "13",
-              "S. Torres (Independiente Petrolero)",
+              "R. Hinojosa (Blooming)",
               "6"
             ],
             [
               "14",
-              "Felipe Fajardo Juan (ABB)",
-              "5"
+              "S. Torres (Independiente Petrolero)",
+              "6"
             ],
             [
               "15",
-              "J. Velásquez (Bolívar)",
+              "E. Triverio (Always Ready)",
               "5"
             ],
             [
               "16",
-              "R. Matheus (Bolívar)",
+              "Felipe Fajardo Juan (ABB)",
               "5"
             ],
             [
               "17",
-              "L. Viviani (Aurora)",
+              "R. Matheus (Bolívar)",
               "5"
             ],
             [
               "18",
-              "M. Núñez (Nacional Potosí)",
+              "L. Viviani (Aurora)",
               "5"
             ],
             [
               "19",
-              "J. Torrico (Aurora)",
+              "M. Núñez (Nacional Potosí)",
               "5"
             ],
             [
               "20",
-              "R. Lima (Always Ready)",
+              "J. Torrico (Aurora)",
               "5"
             ]
           ],
@@ -5411,18 +5297,18 @@
             "https://promediosinfo.com/imgs/min/16x16x3700.png.pagespeed.ic.LFpLxGxQfS.png",
             "https://promediosinfo.com/imgs/min/16x16x3711.png.pagespeed.ic.0-cv3QuKi8.png",
             "https://promediosinfo.com/imgs/min/16x16x3637.png.pagespeed.ic.l1svMNblCI.png",
+            "https://promediosinfo.com/imgs/min/16x16x3702.png.pagespeed.ic.DeVBSbILJj.png",
             "https://promediosinfo.com/imgs/min/16x16x3706.png.pagespeed.ic.szHEoV78x9.png",
             "https://promediosinfo.com/imgs/min/16x16x3708.png.pagespeed.ic.GheyjPKFjT.png",
             "https://promediosinfo.com/imgs/min/16x16x3702.png.pagespeed.ic.DeVBSbILJj.png",
             "https://promediosinfo.com/imgs/min/16x16x3701.png.pagespeed.ic.HewCJdbGZm.png",
             "https://promediosinfo.com/imgs/min/16x16x15702.png.pagespeed.ic.1mTMh1dKmw.png",
+            "https://promediosinfo.com/imgs/min/16x16x3700.png.pagespeed.ic.LFpLxGxQfS.png",
             "https://promediosinfo.com/imgs/min/16x16x17743.png.pagespeed.ic.qMqbGh1HDk.png",
-            "https://promediosinfo.com/imgs/min/16x16x3702.png.pagespeed.ic.DeVBSbILJj.png",
             "https://promediosinfo.com/imgs/min/16x16x3702.png.pagespeed.ic.DeVBSbILJj.png",
             "https://promediosinfo.com/imgs/min/16x16x3637.png.pagespeed.ic.l1svMNblCI.png",
             "https://promediosinfo.com/imgs/min/16x16x3706.png.pagespeed.ic.szHEoV78x9.png",
-            "https://promediosinfo.com/imgs/min/16x16x3637.png.pagespeed.ic.l1svMNblCI.png",
-            "https://promediosinfo.com/imgs/min/16x16x3700.png.pagespeed.ic.LFpLxGxQfS.png"
+            "https://promediosinfo.com/imgs/min/16x16x3637.png.pagespeed.ic.l1svMNblCI.png"
           ],
           "strong_standings": false,
           "row_groups": null,
@@ -5445,7 +5331,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-14T03:31:44.905366Z",
+        "scraped_at": "2026-12-14T20:31:03.291812Z",
         "source_id": "wikipedia_division_profesional",
         "source_name": "Wikipedia - División Profesional 2026",
         "source_type": "encyclopedia",
@@ -5725,7 +5611,7 @@
         "source_name": "Wikipedia - Copa Bolivia 2026",
         "scope": "bolivia",
         "competition": "copa_division_profesional",
-        "scraped_at": "2026-12-14T03:31:45.467179Z",
+        "scraped_at": "2026-12-14T20:31:03.651782Z",
         "extra": {
           "header": [
             "Fecha",
@@ -6911,7 +6797,7 @@
         "source_name": "Series — Serie A + Series — Serie B + Series — Serie C + Series — Serie D",
         "scope": "bolivia",
         "competition": "copa_division_profesional",
-        "scraped_at": "2026-12-14T03:31:45.386631Z",
+        "scraped_at": "2026-12-14T20:31:03.601344Z",
         "extra": {
           "rows": [
             [
@@ -7225,7 +7111,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-14T03:31:45.585359Z",
+        "scraped_at": "2026-12-14T20:31:03.723020Z",
         "source_id": "wikipedia_copa_bolivia",
         "source_name": "Wikipedia - Copa Bolivia 2026",
         "source_type": "encyclopedia",
@@ -7258,7 +7144,7 @@
         "source_name": "Wikipedia - Copa Libertadores 2026",
         "scope": "conmebol",
         "competition": "libertadores",
-        "scraped_at": "2026-12-14T03:31:47.636925Z",
+        "scraped_at": "2026-12-14T20:31:05.089840Z",
         "extra": {
           "header": [
             "Fecha",
@@ -7785,7 +7671,7 @@
         "source_name": "Wikipedia - Copa Libertadores 2026",
         "scope": "conmebol",
         "competition": "libertadores",
-        "scraped_at": "2026-12-14T03:31:47.636925Z",
+        "scraped_at": "2026-12-14T20:31:05.089840Z",
         "extra": {
           "rows": [
             [
@@ -8267,7 +8153,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-14T03:31:47.190922Z",
+        "scraped_at": "2026-12-14T20:31:04.801144Z",
         "source_id": "wikipedia_libertadores",
         "source_name": "Wikipedia - Copa Libertadores 2026",
         "source_type": "encyclopedia",
@@ -8330,7 +8216,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-14T03:31:47.204823Z",
+        "scraped_at": "2026-12-14T20:31:04.809040Z",
         "source_id": "wikipedia_libertadores",
         "source_name": "Wikipedia - Copa Libertadores 2026",
         "source_type": "encyclopedia",
@@ -8391,7 +8277,7 @@
         "source_name": "Wikipedia - Copa Libertadores 2026",
         "scope": "conmebol",
         "competition": "libertadores",
-        "scraped_at": "2026-12-14T03:31:47.636925Z",
+        "scraped_at": "2026-12-14T20:31:05.089840Z",
         "extra": {
           "rows": [
             [
@@ -8869,7 +8755,7 @@
         "source_name": "Grupo A + Grupo B + Grupo C + Grupo D + Grupo E + Grupo F + Grupo G + Grupo H",
         "scope": "conmebol",
         "competition": "libertadores",
-        "scraped_at": "2026-12-14T03:31:46.669379Z",
+        "scraped_at": "2026-12-14T20:31:04.501591Z",
         "extra": {
           "rows": [
             [
@@ -9387,7 +9273,7 @@
         "source_name": "Wikipedia - Copa Sudamericana 2026",
         "scope": "conmebol",
         "competition": "sudamericana",
-        "scraped_at": "2026-12-14T03:31:50.329310Z",
+        "scraped_at": "2026-12-14T20:31:07.411219Z",
         "extra": {
           "header": [
             "Fecha",
@@ -10186,7 +10072,7 @@
         "source_name": "Wikipedia - Copa Sudamericana 2026",
         "scope": "conmebol",
         "competition": "sudamericana",
-        "scraped_at": "2026-12-14T03:31:50.329310Z",
+        "scraped_at": "2026-12-14T20:31:07.411219Z",
         "extra": {
           "rows": [
             [
@@ -10668,7 +10554,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-14T03:31:49.562104Z",
+        "scraped_at": "2026-12-14T20:31:06.756857Z",
         "source_id": "wikipedia_sudamericana",
         "source_name": "Wikipedia - Copa Sudamericana 2026",
         "source_type": "encyclopedia",
@@ -10752,7 +10638,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-14T03:31:49.577880Z",
+        "scraped_at": "2026-12-14T20:31:06.770565Z",
         "source_id": "wikipedia_sudamericana",
         "source_name": "Wikipedia - Copa Sudamericana 2026",
         "source_type": "encyclopedia",
@@ -10825,7 +10711,7 @@
         "source_name": "Wikipedia - Copa Sudamericana 2026",
         "scope": "conmebol",
         "competition": "sudamericana",
-        "scraped_at": "2026-12-14T03:31:50.329310Z",
+        "scraped_at": "2026-12-14T20:31:07.411219Z",
         "extra": {
           "rows": [
             [
@@ -11303,7 +11189,7 @@
         "source_name": "Grupo A + Grupo B + Grupo C + Grupo D + Grupo E + Grupo F + Grupo G + Grupo H",
         "scope": "conmebol",
         "competition": "sudamericana",
-        "scraped_at": "2026-12-14T03:31:48.710382Z",
+        "scraped_at": "2026-12-14T20:31:06.142955Z",
         "extra": {
           "rows": [
             [
@@ -11811,6 +11697,74 @@
             "club_logo"
           ]
         }
+      }
+    },
+    "general": {
+      "standings": {
+        "id": "40be4379252eb9ba4c95",
+        "kind": "table",
+        "title": "Deportes",
+        "text": "",
+        "url": "https://www.lostiempos.com/deportes",
+        "image_url": "",
+        "video_url": "",
+        "thumbnail_url": "",
+        "media_type": "none",
+        "published_at": null,
+        "scraped_at": "2026-12-14T20:28:34.018032Z",
+        "source_id": "lostiempos_deportes",
+        "source_name": "Los Tiempos - Deportes",
+        "source_type": "media",
+        "source_authority": 0.9,
+        "scope": "bolivia",
+        "competition": "general",
+        "rank_score": 0.725,
+        "stale": false,
+        "extra": {
+          "rows": [
+            [
+              "1 Llega a Tarija el Vicepresidente de Paraguay para participar en la reunión de Urupabol Ver más",
+              "2 Bolívar toma ventaja en la definición del título y Always Ready espera en Potosí Ver más"
+            ],
+            [
+              "3 Lara participa en el Foro L20 de EEUU para promover oportunidades de negocio en Bolivia Ver más",
+              "4 19 aprehendidos por el bloqueo en Yapacaní comparecen ante un juez cautelar Ver más"
+            ],
+            [
+              "5 Trump llega a Miami para la cumbre del G20 y promete 2 días \"muy interesantes\" Ver más",
+              "6 Always Ready se corona campeón tras el empate de Bolívar ante San Antonio Ver más"
+            ],
+            [
+              "7 Cancillería destaca cuatro beneficios de la cumbre de Urupabol para Bolivia en producción, energía y conectividad Ver más",
+              "8 Tarija reúne a cuatro países para impulsar la hidrovía Paraguay-Paraná Ver más"
+            ],
+            [
+              "9 Challapata: Policía incauta 4,2 toneladas de marihuana que eran trasladadas a Chile Ver más",
+              "10 Juez dispone prisión preventiva para 14 imputados por los bloqueos en Yapacaní. Ver más"
+            ]
+          ],
+          "logos": [
+            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/14/para.jpg?itok=Sp61OQcd",
+            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/14/lara_eeuu_26.jpg?itok=mv-_lixZ",
+            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/9/22/trump_presidente_ed_listo.jpg?itok=9FGcP-py",
+            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/14/uru.jpg?itok=5r5YuL-M",
+            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/14/okk.jpg?itok=0dNWSl0E"
+          ],
+          "strong_standings": false,
+          "row_groups": null,
+          "related_sources": [
+            {
+              "source_name": "ERBOL - Deporte",
+              "url": "https://erbol.com.bo/deporte",
+              "published_at": null
+            }
+          ],
+          "selection_score": 0.92,
+          "selected_as_current": true,
+          "selection_reason": "única tabla de posiciones detectada para esta competición"
+        },
+        "published_date": "",
+        "published_display": ""
       }
     }
   }

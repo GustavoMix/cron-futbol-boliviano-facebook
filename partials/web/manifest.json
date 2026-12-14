@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-14T03:34:02.601572Z",
+  "generated_at": "2026-12-14T20:32:21.924032Z",
   "timezone": "America/La_Paz",
   "ranking_policy": {
     "news_social": "72% frescura + 28% autoridad de fuente",
@@ -9,7 +9,7 @@
   },
   "files": {
     "bolivia.json": {
-      "items": 282
+      "items": 346
     },
     "conmebol.json": {
       "items": 101
@@ -27,7 +27,7 @@
       "items": 0
     },
     "app_feed.json": {
-      "items": 155
+      "items": 198
     },
     "current_tables.json": {
       "items": 0
@@ -146,7 +146,7 @@
       "id": "diez_futbol",
       "name": "DIEZ - Fútbol",
       "ok": true,
-      "items": 42
+      "items": 41
     },
     {
       "id": "diez_futbol_boliviano",
@@ -158,7 +158,7 @@
       "id": "eldeber_deportes",
       "name": "EL DEBER - Deportes",
       "ok": true,
-      "items": 78
+      "items": 77
     },
     {
       "id": "lostiempos_deportes",
@@ -187,14 +187,14 @@
     {
       "id": "larazon_futbol_boliviano",
       "name": "La Razón - Fútbol Profesional Boliviano",
-      "ok": false,
-      "items": 0
+      "ok": true,
+      "items": 71
     },
     {
       "id": "vision360_futbol_boliviano",
       "name": "Visión 360 - Fútbol Boliviano",
       "ok": true,
-      "items": 43
+      "items": 42
     },
     {
       "id": "oxigeno_deportes",
@@ -296,7 +296,7 @@
       "id": "marca_futbol",
       "name": "Marca - Fútbol",
       "ok": true,
-      "items": 69
+      "items": 70
     },
     {
       "id": "as_futbol",
@@ -314,7 +314,7 @@
       "id": "goal_espanol",
       "name": "Goal.com (español)",
       "ok": true,
-      "items": 40
+      "items": 39
     },
     {
       "id": "foxsports_latam",
@@ -331,16 +331,12 @@
   ],
   "errors": [
     {
-      "source": "larazon_futbol_boliviano",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://larazon.bo/categoria/marcas/futbol-profesional-boliviano/"
-    },
-    {
       "source": "atb_deportes",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://www.atb.com.bo/categoria/deportes/"
     },
     {
       "source": "abi_deportes",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='abi.bo', port=443): Max retries exceeded with url: /category/noticas/deporte/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='abi.bo', port=443) at 0x720018e1cb30>, 'Connection to abi.bo timed out. (connect timeout=25)'))"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='abi.bo', port=443): Max retries exceeded with url: /category/noticas/deporte/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='abi.bo', port=443) at 0x7b6ad6540740>, 'Connection to abi.bo timed out. (connect timeout=25)'))"
     },
     {
       "source": "conmebol_eliminatorias",
@@ -352,10 +348,10 @@
     }
   ],
   "totals": {
-    "items_before_filter": 813,
-    "items_after_filter_dedupe": 550,
-    "web_sources_ok": 43,
-    "web_sources_error": 6,
+    "items_before_filter": 881,
+    "items_after_filter_dedupe": 614,
+    "web_sources_ok": 44,
+    "web_sources_error": 5,
     "social_items": 0
   }
 }

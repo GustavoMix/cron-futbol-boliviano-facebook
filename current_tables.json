@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-14T20:32:07.506272Z",
+  "generated_at": "2026-12-15T15:20:51.137281Z",
   "policy": "datos vigentes; fases KO solo confirman clasificados cuando la serie ida/vuelta terminó; escudo real o bandera-país como fallback",
   "assets_policy": "club_logo > country_flag > none",
   "team_assets": {
@@ -560,7 +560,7 @@
         "source_name": "Wikipedia - División Profesional 2026",
         "scope": "bolivia",
         "competition": "division_profesional",
-        "scraped_at": "2026-12-14T20:31:03.223871Z",
+        "scraped_at": "2026-12-15T15:19:11.767533Z",
         "extra": {
           "header": [
             "Fecha",
@@ -4678,7 +4678,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-14T20:31:02.973275Z",
+        "scraped_at": "2026-12-15T15:19:11.485864Z",
         "source_id": "wikipedia_division_profesional",
         "source_name": "Wikipedia - División Profesional 2026",
         "source_type": "encyclopedia",
@@ -4988,7 +4988,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-14T20:27:49.985869Z",
+        "scraped_at": "2026-12-15T15:16:39.225737Z",
         "source_id": "promediosinfo_bolivia",
         "source_name": "Promedios Info - Liga Boliviana",
         "source_type": "aggregator",
@@ -5008,7 +5008,7 @@
             [
               "1",
               "E. Triverio (Always Ready)",
-              "23",
+              "24",
               "2"
             ],
             [
@@ -5054,43 +5054,43 @@
               "0"
             ],
             [
-              "9",
+              "8",
+              "A. Terrazas (San Antonio Bulo Bulo)",
+              "10",
+              "3"
+            ],
+            [
+              "10",
               "G. Sotomayor (The Strongest)",
               "9",
               "0"
             ],
             [
-              "9",
+              "10",
               "H. Rodríguez (Universitario de Vinto)",
               "9",
               "1"
             ],
             [
-              "9",
+              "10",
               "J. Godoy (Always Ready)",
               "9",
               "1"
             ],
             [
-              "9",
+              "10",
               "A. Estacio (The Strongest)",
               "9",
               "2"
             ],
             [
-              "9",
-              "A. Terrazas (San Antonio Bulo Bulo)",
-              "9",
-              "2"
-            ],
-            [
-              "9",
+              "10",
               "R. Ramallo (Aurora)",
               "9",
               "3"
             ],
             [
-              "9",
+              "10",
               "J. Arrascaita (The Strongest)",
               "9",
               "4"
@@ -5121,7 +5121,7 @@
             ],
             [
               "20",
-              "L. Figueroa (ABB)",
+              "C. Algarañaz (Always Ready)",
               "7",
               "1"
             ]
@@ -5136,18 +5136,18 @@
             "https://promediosinfo.com/imgs/min/16x16x3702.png.pagespeed.ic.DeVBSbILJj.png",
             "https://promediosinfo.com/imgs/min/16x16x3711.png.pagespeed.ic.0-cv3QuKi8.png",
             "https://promediosinfo.com/imgs/min/16x16x3708.png.pagespeed.ic.GheyjPKFjT.png",
+            "https://promediosinfo.com/imgs/min/16x16x17760.png.pagespeed.ic.P_DIGvD9hC.png",
             "https://promediosinfo.com/imgs/min/16x16x3711.png.pagespeed.ic.0-cv3QuKi8.png",
             "https://promediosinfo.com/imgs/min/16x16x17762.png.pagespeed.ic.F7ig11QhTN.png",
             "https://promediosinfo.com/imgs/min/16x16x3700.png.pagespeed.ic.LFpLxGxQfS.png",
             "https://promediosinfo.com/imgs/min/16x16x3711.png.pagespeed.ic.0-cv3QuKi8.png",
-            "https://promediosinfo.com/imgs/min/16x16x17760.png.pagespeed.ic.P_DIGvD9hC.png",
             "https://promediosinfo.com/imgs/min/16x16x3637.png.pagespeed.ic.l1svMNblCI.png",
             "https://promediosinfo.com/imgs/min/16x16x3711.png.pagespeed.ic.0-cv3QuKi8.png",
             "https://promediosinfo.com/imgs/min/16x16x3706.png.pagespeed.ic.szHEoV78x9.png",
             "https://promediosinfo.com/imgs/min/16x16x3707.png.pagespeed.ic.1mTMh1dKmw.png",
             "https://promediosinfo.com/imgs/min/16x16x3707.png.pagespeed.ic.1mTMh1dKmw.png",
             "https://promediosinfo.com/imgs/min/16x16x3708.png.pagespeed.ic.GheyjPKFjT.png",
-            "https://promediosinfo.com/imgs/min/16x16x17743.png.pagespeed.ic.qMqbGh1HDk.png"
+            "https://promediosinfo.com/imgs/min/16x16x3700.png.pagespeed.ic.LFpLxGxQfS.png"
           ],
           "strong_standings": false,
           "row_groups": null,
@@ -5170,7 +5170,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-14T20:27:49.987771Z",
+        "scraped_at": "2026-12-15T15:16:39.228266Z",
         "source_id": "promediosinfo_bolivia",
         "source_name": "Promedios Info - Liga Boliviana",
         "source_type": "aggregator",
@@ -5331,7 +5331,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-14T20:31:03.291812Z",
+        "scraped_at": "2026-12-15T15:19:11.844384Z",
         "source_id": "wikipedia_division_profesional",
         "source_name": "Wikipedia - División Profesional 2026",
         "source_type": "encyclopedia",
@@ -5611,7 +5611,7 @@
         "source_name": "Wikipedia - Copa Bolivia 2026",
         "scope": "bolivia",
         "competition": "copa_division_profesional",
-        "scraped_at": "2026-12-14T20:31:03.651782Z",
+        "scraped_at": "2026-12-15T15:19:12.443527Z",
         "extra": {
           "header": [
             "Fecha",
@@ -6797,7 +6797,7 @@
         "source_name": "Series — Serie A + Series — Serie B + Series — Serie C + Series — Serie D",
         "scope": "bolivia",
         "competition": "copa_division_profesional",
-        "scraped_at": "2026-12-14T20:31:03.601344Z",
+        "scraped_at": "2026-12-15T15:19:12.373159Z",
         "extra": {
           "rows": [
             [
@@ -7111,7 +7111,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-14T20:31:03.723020Z",
+        "scraped_at": "2026-12-15T15:19:12.545214Z",
         "source_id": "wikipedia_copa_bolivia",
         "source_name": "Wikipedia - Copa Bolivia 2026",
         "source_type": "encyclopedia",
@@ -7144,7 +7144,7 @@
         "source_name": "Wikipedia - Copa Libertadores 2026",
         "scope": "conmebol",
         "competition": "libertadores",
-        "scraped_at": "2026-12-14T20:31:05.089840Z",
+        "scraped_at": "2026-12-15T15:19:14.248367Z",
         "extra": {
           "header": [
             "Fecha",
@@ -7671,7 +7671,7 @@
         "source_name": "Wikipedia - Copa Libertadores 2026",
         "scope": "conmebol",
         "competition": "libertadores",
-        "scraped_at": "2026-12-14T20:31:05.089840Z",
+        "scraped_at": "2026-12-15T15:19:14.248367Z",
         "extra": {
           "rows": [
             [
@@ -8153,7 +8153,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-14T20:31:04.801144Z",
+        "scraped_at": "2026-12-15T15:19:13.870848Z",
         "source_id": "wikipedia_libertadores",
         "source_name": "Wikipedia - Copa Libertadores 2026",
         "source_type": "encyclopedia",
@@ -8216,7 +8216,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-14T20:31:04.809040Z",
+        "scraped_at": "2026-12-15T15:19:13.882684Z",
         "source_id": "wikipedia_libertadores",
         "source_name": "Wikipedia - Copa Libertadores 2026",
         "source_type": "encyclopedia",
@@ -8277,7 +8277,7 @@
         "source_name": "Wikipedia - Copa Libertadores 2026",
         "scope": "conmebol",
         "competition": "libertadores",
-        "scraped_at": "2026-12-14T20:31:05.089840Z",
+        "scraped_at": "2026-12-15T15:19:14.248367Z",
         "extra": {
           "rows": [
             [
@@ -8755,7 +8755,7 @@
         "source_name": "Grupo A + Grupo B + Grupo C + Grupo D + Grupo E + Grupo F + Grupo G + Grupo H",
         "scope": "conmebol",
         "competition": "libertadores",
-        "scraped_at": "2026-12-14T20:31:04.501591Z",
+        "scraped_at": "2026-12-15T15:19:13.427569Z",
         "extra": {
           "rows": [
             [
@@ -9273,7 +9273,7 @@
         "source_name": "Wikipedia - Copa Sudamericana 2026",
         "scope": "conmebol",
         "competition": "sudamericana",
-        "scraped_at": "2026-12-14T20:31:07.411219Z",
+        "scraped_at": "2026-12-15T15:19:16.809382Z",
         "extra": {
           "header": [
             "Fecha",
@@ -10072,7 +10072,7 @@
         "source_name": "Wikipedia - Copa Sudamericana 2026",
         "scope": "conmebol",
         "competition": "sudamericana",
-        "scraped_at": "2026-12-14T20:31:07.411219Z",
+        "scraped_at": "2026-12-15T15:19:16.809382Z",
         "extra": {
           "rows": [
             [
@@ -10554,7 +10554,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-14T20:31:06.756857Z",
+        "scraped_at": "2026-12-15T15:19:16.189777Z",
         "source_id": "wikipedia_sudamericana",
         "source_name": "Wikipedia - Copa Sudamericana 2026",
         "source_type": "encyclopedia",
@@ -10638,7 +10638,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-14T20:31:06.770565Z",
+        "scraped_at": "2026-12-15T15:19:16.202460Z",
         "source_id": "wikipedia_sudamericana",
         "source_name": "Wikipedia - Copa Sudamericana 2026",
         "source_type": "encyclopedia",
@@ -10711,7 +10711,7 @@
         "source_name": "Wikipedia - Copa Sudamericana 2026",
         "scope": "conmebol",
         "competition": "sudamericana",
-        "scraped_at": "2026-12-14T20:31:07.411219Z",
+        "scraped_at": "2026-12-15T15:19:16.809382Z",
         "extra": {
           "rows": [
             [
@@ -11189,7 +11189,7 @@
         "source_name": "Grupo A + Grupo B + Grupo C + Grupo D + Grupo E + Grupo F + Grupo G + Grupo H",
         "scope": "conmebol",
         "competition": "sudamericana",
-        "scraped_at": "2026-12-14T20:31:06.142955Z",
+        "scraped_at": "2026-12-15T15:19:15.506685Z",
         "extra": {
           "rows": [
             [
@@ -11711,7 +11711,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-14T20:28:34.018032Z",
+        "scraped_at": "2026-12-15T15:17:10.889721Z",
         "source_id": "lostiempos_deportes",
         "source_name": "Los Tiempos - Deportes",
         "source_type": "media",
@@ -11723,32 +11723,32 @@
         "extra": {
           "rows": [
             [
-              "1 Llega a Tarija el Vicepresidente de Paraguay para participar en la reunión de Urupabol Ver más",
-              "2 Bolívar toma ventaja en la definición del título y Always Ready espera en Potosí Ver más"
+              "1 Mujer muere a manos de su pareja; el hombre intentó simular que la víctima se quitó la vida Ver más",
+              "2 Primeras imágenes del telescopio Nancy Grace Roman de la NASA: un campo de visión 100 veces mayor que el del Hubble Ver más"
             ],
             [
-              "3 Lara participa en el Foro L20 de EEUU para promover oportunidades de negocio en Bolivia Ver más",
-              "4 19 aprehendidos por el bloqueo en Yapacaní comparecen ante un juez cautelar Ver más"
+              "3 El fenómeno Dunesday llega a las salas cinematográficas de Cochabamba Ver más",
+              "4 Llega a Tarija el Vicepresidente de Paraguay para participar en la reunión de Urupabol Ver más"
             ],
             [
-              "5 Trump llega a Miami para la cumbre del G20 y promete 2 días \"muy interesantes\" Ver más",
-              "6 Always Ready se corona campeón tras el empate de Bolívar ante San Antonio Ver más"
+              "5 Notre Dame estrena seis vidrieras contemporáneas de Claire Tabouret en medio de una polémica patrimonial Ver más",
+              "6 La Policía adiestrará a 3 crías de golden retriever rescatadas en la terminal Ver más"
             ],
             [
-              "7 Cancillería destaca cuatro beneficios de la cumbre de Urupabol para Bolivia en producción, energía y conectividad Ver más",
-              "8 Tarija reúne a cuatro países para impulsar la hidrovía Paraguay-Paraná Ver más"
+              "7 Lara participa en el Foro L20 de EEUU para promover oportunidades de negocio en Bolivia Ver más",
+              "8 Diciembre 2026: lluvia de estrellas, tránsitos planetarios y Luna llena Ver más"
             ],
             [
-              "9 Challapata: Policía incauta 4,2 toneladas de marihuana que eran trasladadas a Chile Ver más",
-              "10 Juez dispone prisión preventiva para 14 imputados por los bloqueos en Yapacaní. Ver más"
+              "9 El Senamhi emite alertas por lluvias, pero el jueves volverá el intenso calor Ver más",
+              "10 Trump llega a Miami para la cumbre del G20 y promete 2 días \"muy interesantes\" Ver más"
             ]
           ],
           "logos": [
-            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/14/para.jpg?itok=Sp61OQcd",
+            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/14/muerte.jpg?itok=CHIwIGKd",
+            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/15/6_dc_cartelera_1.jpg?itok=9xKasFGv",
+            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/14/2_0.jpg?itok=d2XTfu0n",
             "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/14/lara_eeuu_26.jpg?itok=mv-_lixZ",
-            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/9/22/trump_presidente_ed_listo.jpg?itok=9FGcP-py",
-            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/14/uru.jpg?itok=5r5YuL-M",
-            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/14/okk.jpg?itok=0dNWSl0E"
+            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/15/8_me_1_rrss.jpg?itok=Tegw6wV0"
           ],
           "strong_standings": false,
           "row_groups": null,

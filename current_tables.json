@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-15T15:20:51.137281Z",
+  "generated_at": "2026-12-16T07:41:49.555264Z",
   "policy": "datos vigentes; fases KO solo confirman clasificados cuando la serie ida/vuelta terminó; escudo real o bandera-país como fallback",
   "assets_policy": "club_logo > country_flag > none",
   "team_assets": {
@@ -560,7 +560,7 @@
         "source_name": "Wikipedia - División Profesional 2026",
         "scope": "bolivia",
         "competition": "division_profesional",
-        "scraped_at": "2026-12-15T15:19:11.767533Z",
+        "scraped_at": "2026-12-16T07:40:44.488665Z",
         "extra": {
           "header": [
             "Fecha",
@@ -4678,7 +4678,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-15T15:19:11.485864Z",
+        "scraped_at": "2026-12-16T07:40:44.259069Z",
         "source_id": "wikipedia_division_profesional",
         "source_name": "Wikipedia - División Profesional 2026",
         "source_type": "encyclopedia",
@@ -4978,9 +4978,9 @@
         "published_display": ""
       },
       "top_scorers": {
-        "id": "e1c4136eec649d05d8a1",
+        "id": "3ca085116cac3da64994",
         "kind": "top_scorers",
-        "title": "Primera División 2026",
+        "title": "Liga Boliviana 2026",
         "text": "",
         "url": "https://promediosinfo.com/liga/bolivia.html",
         "image_url": "",
@@ -4988,7 +4988,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-15T15:16:39.225737Z",
+        "scraped_at": "2026-12-16T07:38:25.135601Z",
         "source_id": "promediosinfo_bolivia",
         "source_name": "Promedios Info - Liga Boliviana",
         "source_type": "aggregator",
@@ -5160,9 +5160,9 @@
         "published_display": ""
       },
       "assists": {
-        "id": "8e14bafb0f83791514bf",
+        "id": "79b0c5fefeabcf1999ac",
         "kind": "assists",
-        "title": "Primera División 2026",
+        "title": "Liga Boliviana 2026",
         "text": "",
         "url": "https://promediosinfo.com/liga/bolivia.html",
         "image_url": "",
@@ -5170,7 +5170,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-15T15:16:39.228266Z",
+        "scraped_at": "2026-12-16T07:38:25.137848Z",
         "source_id": "promediosinfo_bolivia",
         "source_name": "Promedios Info - Liga Boliviana",
         "source_type": "aggregator",
@@ -5331,7 +5331,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-15T15:19:11.844384Z",
+        "scraped_at": "2026-12-16T07:40:44.551013Z",
         "source_id": "wikipedia_division_profesional",
         "source_name": "Wikipedia - División Profesional 2026",
         "source_type": "encyclopedia",
@@ -5611,7 +5611,7 @@
         "source_name": "Wikipedia - Copa Bolivia 2026",
         "scope": "bolivia",
         "competition": "copa_division_profesional",
-        "scraped_at": "2026-12-15T15:19:12.443527Z",
+        "scraped_at": "2026-12-16T07:40:44.873203Z",
         "extra": {
           "header": [
             "Fecha",
@@ -6797,7 +6797,7 @@
         "source_name": "Series — Serie A + Series — Serie B + Series — Serie C + Series — Serie D",
         "scope": "bolivia",
         "competition": "copa_division_profesional",
-        "scraped_at": "2026-12-15T15:19:12.373159Z",
+        "scraped_at": "2026-12-16T07:40:44.816124Z",
         "extra": {
           "rows": [
             [
@@ -7111,7 +7111,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-15T15:19:12.545214Z",
+        "scraped_at": "2026-12-16T07:40:44.956010Z",
         "source_id": "wikipedia_copa_bolivia",
         "source_name": "Wikipedia - Copa Bolivia 2026",
         "source_type": "encyclopedia",
@@ -7144,7 +7144,7 @@
         "source_name": "Wikipedia - Copa Libertadores 2026",
         "scope": "conmebol",
         "competition": "libertadores",
-        "scraped_at": "2026-12-15T15:19:14.248367Z",
+        "scraped_at": "2026-12-16T07:40:46.312082Z",
         "extra": {
           "header": [
             "Fecha",
@@ -7671,7 +7671,7 @@
         "source_name": "Wikipedia - Copa Libertadores 2026",
         "scope": "conmebol",
         "competition": "libertadores",
-        "scraped_at": "2026-12-15T15:19:14.248367Z",
+        "scraped_at": "2026-12-16T07:40:46.312082Z",
         "extra": {
           "rows": [
             [
@@ -8153,7 +8153,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-15T15:19:13.870848Z",
+        "scraped_at": "2026-12-16T07:40:46.014484Z",
         "source_id": "wikipedia_libertadores",
         "source_name": "Wikipedia - Copa Libertadores 2026",
         "source_type": "encyclopedia",
@@ -8216,7 +8216,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-15T15:19:13.882684Z",
+        "scraped_at": "2026-12-16T07:40:46.023732Z",
         "source_id": "wikipedia_libertadores",
         "source_name": "Wikipedia - Copa Libertadores 2026",
         "source_type": "encyclopedia",
@@ -8277,7 +8277,7 @@
         "source_name": "Wikipedia - Copa Libertadores 2026",
         "scope": "conmebol",
         "competition": "libertadores",
-        "scraped_at": "2026-12-15T15:19:14.248367Z",
+        "scraped_at": "2026-12-16T07:40:46.312082Z",
         "extra": {
           "rows": [
             [
@@ -8755,7 +8755,7 @@
         "source_name": "Grupo A + Grupo B + Grupo C + Grupo D + Grupo E + Grupo F + Grupo G + Grupo H",
         "scope": "conmebol",
         "competition": "libertadores",
-        "scraped_at": "2026-12-15T15:19:13.427569Z",
+        "scraped_at": "2026-12-16T07:40:45.669227Z",
         "extra": {
           "rows": [
             [
@@ -9273,7 +9273,7 @@
         "source_name": "Wikipedia - Copa Sudamericana 2026",
         "scope": "conmebol",
         "competition": "sudamericana",
-        "scraped_at": "2026-12-15T15:19:16.809382Z",
+        "scraped_at": "2026-12-16T07:40:48.058284Z",
         "extra": {
           "header": [
             "Fecha",
@@ -10072,7 +10072,7 @@
         "source_name": "Wikipedia - Copa Sudamericana 2026",
         "scope": "conmebol",
         "competition": "sudamericana",
-        "scraped_at": "2026-12-15T15:19:16.809382Z",
+        "scraped_at": "2026-12-16T07:40:48.058284Z",
         "extra": {
           "rows": [
             [
@@ -10554,7 +10554,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-15T15:19:16.189777Z",
+        "scraped_at": "2026-12-16T07:40:47.566950Z",
         "source_id": "wikipedia_sudamericana",
         "source_name": "Wikipedia - Copa Sudamericana 2026",
         "source_type": "encyclopedia",
@@ -10638,7 +10638,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-15T15:19:16.202460Z",
+        "scraped_at": "2026-12-16T07:40:47.577039Z",
         "source_id": "wikipedia_sudamericana",
         "source_name": "Wikipedia - Copa Sudamericana 2026",
         "source_type": "encyclopedia",
@@ -10711,7 +10711,7 @@
         "source_name": "Wikipedia - Copa Sudamericana 2026",
         "scope": "conmebol",
         "competition": "sudamericana",
-        "scraped_at": "2026-12-15T15:19:16.809382Z",
+        "scraped_at": "2026-12-16T07:40:48.058284Z",
         "extra": {
           "rows": [
             [
@@ -11189,7 +11189,7 @@
         "source_name": "Grupo A + Grupo B + Grupo C + Grupo D + Grupo E + Grupo F + Grupo G + Grupo H",
         "scope": "conmebol",
         "competition": "sudamericana",
-        "scraped_at": "2026-12-15T15:19:15.506685Z",
+        "scraped_at": "2026-12-16T07:40:47.022343Z",
         "extra": {
           "rows": [
             [
@@ -11711,7 +11711,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-15T15:17:10.889721Z",
+        "scraped_at": "2026-12-16T07:38:47.881411Z",
         "source_id": "lostiempos_deportes",
         "source_name": "Los Tiempos - Deportes",
         "source_type": "media",
@@ -11723,32 +11723,32 @@
         "extra": {
           "rows": [
             [
-              "1 Mujer muere a manos de su pareja; el hombre intentó simular que la víctima se quitó la vida Ver más",
-              "2 Primeras imágenes del telescopio Nancy Grace Roman de la NASA: un campo de visión 100 veces mayor que el del Hubble Ver más"
+              "1 Doria Medina: “Nuestra sociedad ha sido penetrada por narcotráfico” Ver más",
+              "2 Denuncian otros 10 proyectos \"fallidos\" del Fondo Indígena Ver más"
             ],
             [
-              "3 El fenómeno Dunesday llega a las salas cinematográficas de Cochabamba Ver más",
-              "4 Llega a Tarija el Vicepresidente de Paraguay para participar en la reunión de Urupabol Ver más"
+              "3 Consejo de la Magistratura define este martes el futuro de Carlos Spencer Ver más",
+              "4 Choferes acordaron \"colchón financiero\" sobre el precio del diésel, afirman que el tope es de Bs 17.90 Ver más"
             ],
             [
-              "5 Notre Dame estrena seis vidrieras contemporáneas de Claire Tabouret en medio de una polémica patrimonial Ver más",
-              "6 La Policía adiestrará a 3 crías de golden retriever rescatadas en la terminal Ver más"
+              "5 Descomunal granizada asola Alcalá, en Chuquisaca Ver más",
+              "6 Niña de 2 años, nueva víctima de infancidio en el trópico de Cochabamba Ver más"
             ],
             [
-              "7 Lara participa en el Foro L20 de EEUU para promover oportunidades de negocio en Bolivia Ver más",
-              "8 Diciembre 2026: lluvia de estrellas, tránsitos planetarios y Luna llena Ver más"
+              "7 Santa Cruz se dota de una guardia departamental Ver más",
+              "8 Senamhi emite alerta meteorológica por lluvias intensas y tormentas en seis departamentos Ver más"
             ],
             [
-              "9 El Senamhi emite alertas por lluvias, pero el jueves volverá el intenso calor Ver más",
-              "10 Trump llega a Miami para la cumbre del G20 y promete 2 días \"muy interesantes\" Ver más"
+              "9 Colombia rompe relaciones diplomáticas con Cuba y Nicaragua Ver más",
+              "10 Gobierno reporta ataque armado contra policías en Challapata tras histórica incautación de marihuana Ver más"
             ]
           ],
           "logos": [
-            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/14/muerte.jpg?itok=CHIwIGKd",
-            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/15/6_dc_cartelera_1.jpg?itok=9xKasFGv",
-            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/14/2_0.jpg?itok=d2XTfu0n",
-            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/14/lara_eeuu_26.jpg?itok=mv-_lixZ",
-            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/15/8_me_1_rrss.jpg?itok=Tegw6wV0"
+            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/15/samuel_doria_medina_unitel_ed_va.jpg?itok=lK39lxyd",
+            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/14/spencer_en_cuerda_floja_correo.jpg?itok=Xwx7PjF5",
+            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/14/granizo_alcala_chuquie_unitel.jpg?itok=y46V06uP",
+            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/14/asambleade_scrz_unitel.jpg?itok=FKuCq4PH",
+            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/14/abelardo_en_x.jpg?itok=bmCkUg0A"
           ],
           "strong_standings": false,
           "row_groups": null,

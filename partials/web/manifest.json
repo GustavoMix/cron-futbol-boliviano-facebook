@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-17T19:34:30.672510Z",
+  "generated_at": "2026-12-17T23:25:53.764053Z",
   "timezone": "America/La_Paz",
   "ranking_policy": {
     "news_social": "72% frescura + 28% autoridad de fuente",
@@ -9,13 +9,13 @@
   },
   "files": {
     "bolivia.json": {
-      "items": 362
+      "items": 295
     },
     "conmebol.json": {
       "items": 100
     },
     "internacional.json": {
-      "items": 168
+      "items": 182
     },
     "social.json": {
       "items": 0
@@ -27,7 +27,7 @@
       "items": 0
     },
     "app_feed.json": {
-      "items": 219
+      "items": 181
     },
     "current_tables.json": {
       "items": 0
@@ -187,14 +187,14 @@
     {
       "id": "larazon_futbol_boliviano",
       "name": "La Razón - Fútbol Profesional Boliviano",
-      "ok": true,
-      "items": 70
+      "ok": false,
+      "items": 0
     },
     {
       "id": "vision360_futbol_boliviano",
       "name": "Visión 360 - Fútbol Boliviano",
       "ok": true,
-      "items": 37
+      "items": 36
     },
     {
       "id": "oxigeno_deportes",
@@ -290,7 +290,7 @@
       "id": "espn_futbol",
       "name": "ESPN - Fútbol",
       "ok": true,
-      "items": 0
+      "items": 16
     },
     {
       "id": "marca_futbol",
@@ -331,6 +331,10 @@
   ],
   "errors": [
     {
+      "source": "larazon_futbol_boliviano",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://larazon.bo/categoria/marcas/futbol-profesional-boliviano/"
+    },
+    {
       "source": "atb_deportes",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://www.atb.com.bo/categoria/deportes/"
     },
@@ -344,10 +348,10 @@
     }
   ],
   "totals": {
-    "items_before_filter": 885,
-    "items_after_filter_dedupe": 630,
-    "web_sources_ok": 45,
-    "web_sources_error": 4,
+    "items_before_filter": 830,
+    "items_after_filter_dedupe": 577,
+    "web_sources_ok": 44,
+    "web_sources_error": 5,
     "social_items": 0
   }
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-17T23:25:53.893637Z",
+  "generated_at": "2026-12-18T04:11:15.979756Z",
   "architecture": "3 Facebook groups + 1 web group; feed editorial + fases KO verificadas por serie completa",
   "facebook_groups": [
     {
@@ -24,23 +24,19 @@
   ],
   "totals": {
     "facebook_items": 0,
-    "web_latest_items": 196,
-    "app_feed_items": 181
+    "web_latest_items": 198,
+    "app_feed_items": 220
   },
   "web": {
-    "generated_at": "2026-12-17T23:25:53.764053Z",
+    "generated_at": "2026-12-18T04:11:15.827218Z",
     "totals": {
-      "items_before_filter": 830,
-      "items_after_filter_dedupe": 577,
-      "web_sources_ok": 44,
-      "web_sources_error": 5,
+      "items_before_filter": 886,
+      "items_after_filter_dedupe": 629,
+      "web_sources_ok": 45,
+      "web_sources_error": 4,
       "social_items": 0
     },
     "errors": [
-      {
-        "source": "larazon_futbol_boliviano",
-        "error": "HTTPError: 403 Client Error: Forbidden for url: https://larazon.bo/categoria/marcas/futbol-profesional-boliviano/"
-      },
       {
         "source": "atb_deportes",
         "error": "HTTPError: 404 Client Error: Not Found for url: https://www.atb.com.bo/categoria/deportes/"

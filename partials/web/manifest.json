@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-18T16:45:11.955935Z",
+  "generated_at": "2026-12-18T20:59:55.587982Z",
   "timezone": "America/La_Paz",
   "ranking_policy": {
     "news_social": "72% frescura + 28% autoridad de fuente",
@@ -9,7 +9,7 @@
   },
   "files": {
     "bolivia.json": {
-      "items": 297
+      "items": 296
     },
     "conmebol.json": {
       "items": 100
@@ -27,7 +27,7 @@
       "items": 0
     },
     "app_feed.json": {
-      "items": 176
+      "items": 189
     },
     "current_tables.json": {
       "items": 0
@@ -194,7 +194,7 @@
       "id": "vision360_futbol_boliviano",
       "name": "Visión 360 - Fútbol Boliviano",
       "ok": true,
-      "items": 35
+      "items": 33
     },
     {
       "id": "oxigeno_deportes",
@@ -348,8 +348,8 @@
     }
   ],
   "totals": {
-    "items_before_filter": 813,
-    "items_after_filter_dedupe": 563,
+    "items_before_filter": 811,
+    "items_after_filter_dedupe": 562,
     "web_sources_ok": 44,
     "web_sources_error": 5,
     "social_items": 0

@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-18T04:11:15.827218Z",
+  "generated_at": "2026-12-18T11:00:53.059947Z",
   "timezone": "America/La_Paz",
   "ranking_policy": {
     "news_social": "72% frescura + 28% autoridad de fuente",
@@ -27,7 +27,7 @@
       "items": 0
     },
     "app_feed.json": {
-      "items": 220
+      "items": 213
     },
     "current_tables.json": {
       "items": 0
@@ -188,7 +188,7 @@
       "id": "larazon_futbol_boliviano",
       "name": "La Razón - Fútbol Profesional Boliviano",
       "ok": true,
-      "items": 72
+      "items": 71
     },
     {
       "id": "vision360_futbol_boliviano",
@@ -344,7 +344,7 @@
     }
   ],
   "totals": {
-    "items_before_filter": 886,
+    "items_before_filter": 885,
     "items_after_filter_dedupe": 629,
     "web_sources_ok": 45,
     "web_sources_error": 4,

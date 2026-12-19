@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-18T20:59:55.587982Z",
+  "generated_at": "2026-12-19T00:20:35.315714Z",
   "timezone": "America/La_Paz",
   "ranking_policy": {
     "news_social": "72% frescura + 28% autoridad de fuente",
@@ -9,13 +9,13 @@
   },
   "files": {
     "bolivia.json": {
-      "items": 296
+      "items": 358
     },
     "conmebol.json": {
       "items": 100
     },
     "internacional.json": {
-      "items": 166
+      "items": 165
     },
     "social.json": {
       "items": 0
@@ -27,7 +27,7 @@
       "items": 0
     },
     "app_feed.json": {
-      "items": 189
+      "items": 212
     },
     "current_tables.json": {
       "items": 0
@@ -187,8 +187,8 @@
     {
       "id": "larazon_futbol_boliviano",
       "name": "La Razón - Fútbol Profesional Boliviano",
-      "ok": false,
-      "items": 0
+      "ok": true,
+      "items": 71
     },
     {
       "id": "vision360_futbol_boliviano",
@@ -302,7 +302,7 @@
       "id": "as_futbol",
       "name": "AS.com - Fútbol",
       "ok": true,
-      "items": 52
+      "items": 50
     },
     {
       "id": "ole_futbol_internacional",
@@ -331,10 +331,6 @@
   ],
   "errors": [
     {
-      "source": "larazon_futbol_boliviano",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://larazon.bo/categoria/marcas/futbol-profesional-boliviano/"
-    },
-    {
       "source": "atb_deportes",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://www.atb.com.bo/categoria/deportes/"
     },
@@ -348,10 +344,10 @@
     }
   ],
   "totals": {
-    "items_before_filter": 811,
-    "items_after_filter_dedupe": 562,
-    "web_sources_ok": 44,
-    "web_sources_error": 5,
+    "items_before_filter": 880,
+    "items_after_filter_dedupe": 623,
+    "web_sources_ok": 45,
+    "web_sources_error": 4,
     "social_items": 0
   }
 }

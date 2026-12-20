@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-20T15:41:59.888207Z",
+  "generated_at": "2026-12-20T19:52:18.242812Z",
   "timezone": "America/La_Paz",
   "ranking_policy": {
     "news_social": "72% frescura + 28% autoridad de fuente",
@@ -9,13 +9,13 @@
   },
   "files": {
     "bolivia.json": {
-      "items": 276
+      "items": 352
     },
     "conmebol.json": {
       "items": 100
     },
     "internacional.json": {
-      "items": 186
+      "items": 165
     },
     "social.json": {
       "items": 0
@@ -27,7 +27,7 @@
       "items": 0
     },
     "app_feed.json": {
-      "items": 178
+      "items": 200
     },
     "current_tables.json": {
       "items": 0
@@ -134,7 +134,7 @@
       "id": "unitel_atodo_deporte",
       "name": "Unitel - A Todo Deporte",
       "ok": true,
-      "items": 12
+      "items": 13
     },
     {
       "id": "unitel_division_profesional",
@@ -187,8 +187,8 @@
     {
       "id": "larazon_futbol_boliviano",
       "name": "La Razón - Fútbol Profesional Boliviano",
-      "ok": false,
-      "items": 0
+      "ok": true,
+      "items": 71
     },
     {
       "id": "vision360_futbol_boliviano",
@@ -199,8 +199,8 @@
     {
       "id": "oxigeno_deportes",
       "name": "Oxígeno - Deportes",
-      "ok": false,
-      "items": 0
+      "ok": true,
+      "items": 12
     },
     {
       "id": "atb_deportes",
@@ -290,13 +290,13 @@
       "id": "espn_futbol",
       "name": "ESPN - Fútbol",
       "ok": true,
-      "items": 24
+      "items": 0
     },
     {
       "id": "marca_futbol",
       "name": "Marca - Fútbol",
       "ok": true,
-      "items": 69
+      "items": 67
     },
     {
       "id": "as_futbol",
@@ -331,14 +331,6 @@
   ],
   "errors": [
     {
-      "source": "larazon_futbol_boliviano",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://larazon.bo/categoria/marcas/futbol-profesional-boliviano/"
-    },
-    {
-      "source": "oxigeno_deportes",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='oxigeno.bo', port=443): Max retries exceeded with url: /categorias/deportes/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='oxigeno.bo', port=443) at 0x7f2b27862d80>, 'Connection to oxigeno.bo timed out. (connect timeout=25)'))"
-    },
-    {
       "source": "atb_deportes",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://www.atb.com.bo/categoria/deportes/"
     },
@@ -352,10 +344,10 @@
     }
   ],
   "totals": {
-    "items_before_filter": 818,
-    "items_after_filter_dedupe": 562,
-    "web_sources_ok": 43,
-    "web_sources_error": 6,
+    "items_before_filter": 876,
+    "items_after_filter_dedupe": 617,
+    "web_sources_ok": 45,
+    "web_sources_error": 4,
     "social_items": 0
   }
 }

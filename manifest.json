@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-20T09:59:28.902795Z",
+  "generated_at": "2026-12-20T15:42:00.013345Z",
   "architecture": "3 Facebook groups + 1 web group; feed editorial + fases KO verificadas por serie completa",
   "facebook_groups": [
     {
@@ -24,19 +24,27 @@
   ],
   "totals": {
     "facebook_items": 0,
-    "web_latest_items": 200,
-    "app_feed_items": 215
+    "web_latest_items": 199,
+    "app_feed_items": 178
   },
   "web": {
-    "generated_at": "2026-12-20T09:59:28.766389Z",
+    "generated_at": "2026-12-20T15:41:59.888207Z",
     "totals": {
-      "items_before_filter": 878,
-      "items_after_filter_dedupe": 619,
-      "web_sources_ok": 45,
-      "web_sources_error": 4,
+      "items_before_filter": 818,
+      "items_after_filter_dedupe": 562,
+      "web_sources_ok": 43,
+      "web_sources_error": 6,
       "social_items": 0
     },
     "errors": [
+      {
+        "source": "larazon_futbol_boliviano",
+        "error": "HTTPError: 403 Client Error: Forbidden for url: https://larazon.bo/categoria/marcas/futbol-profesional-boliviano/"
+      },
+      {
+        "source": "oxigeno_deportes",
+        "error": "ConnectTimeout: HTTPSConnectionPool(host='oxigeno.bo', port=443): Max retries exceeded with url: /categorias/deportes/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='oxigeno.bo', port=443) at 0x7f2b27862d80>, 'Connection to oxigeno.bo timed out. (connect timeout=25)'))"
+      },
       {
         "source": "atb_deportes",
         "error": "HTTPError: 404 Client Error: Not Found for url: https://www.atb.com.bo/categoria/deportes/"

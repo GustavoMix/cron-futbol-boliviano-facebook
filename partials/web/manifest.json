@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-21T12:40:40.258132Z",
+  "generated_at": "2026-12-21T21:34:09.648054Z",
   "timezone": "America/La_Paz",
   "ranking_policy": {
     "news_social": "72% frescura + 28% autoridad de fuente",
@@ -9,13 +9,13 @@
   },
   "files": {
     "bolivia.json": {
-      "items": 352
+      "items": 345
     },
     "conmebol.json": {
       "items": 100
     },
     "internacional.json": {
-      "items": 151
+      "items": 129
     },
     "social.json": {
       "items": 0
@@ -27,7 +27,7 @@
       "items": 0
     },
     "app_feed.json": {
-      "items": 201
+      "items": 190
     },
     "current_tables.json": {
       "items": 0
@@ -188,7 +188,7 @@
       "id": "larazon_futbol_boliviano",
       "name": "La Razón - Fútbol Profesional Boliviano",
       "ok": true,
-      "items": 71
+      "items": 72
     },
     {
       "id": "vision360_futbol_boliviano",
@@ -199,8 +199,8 @@
     {
       "id": "oxigeno_deportes",
       "name": "Oxígeno - Deportes",
-      "ok": true,
-      "items": 12
+      "ok": false,
+      "items": 0
     },
     {
       "id": "atb_deportes",
@@ -290,13 +290,13 @@
       "id": "espn_futbol",
       "name": "ESPN - Fútbol",
       "ok": true,
-      "items": 23
+      "items": 0
     },
     {
       "id": "marca_futbol",
       "name": "Marca - Fútbol",
       "ok": true,
-      "items": 71
+      "items": 70
     },
     {
       "id": "as_futbol",
@@ -314,7 +314,7 @@
       "id": "goal_espanol",
       "name": "Goal.com (español)",
       "ok": true,
-      "items": 40
+      "items": 39
     },
     {
       "id": "foxsports_latam",
@@ -330,6 +330,10 @@
     }
   ],
   "errors": [
+    {
+      "source": "oxigeno_deportes",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='oxigeno.bo', port=443): Max retries exceeded with url: /categorias/deportes/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='oxigeno.bo', port=443) at 0x7f9be3396cc0>, 'Connection to oxigeno.bo timed out. (connect timeout=25)'))"
+    },
     {
       "source": "atb_deportes",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://www.atb.com.bo/categoria/deportes/"
@@ -348,10 +352,10 @@
     }
   ],
   "totals": {
-    "items_before_filter": 853,
-    "items_after_filter_dedupe": 603,
-    "web_sources_ok": 44,
-    "web_sources_error": 5,
+    "items_before_filter": 817,
+    "items_after_filter_dedupe": 574,
+    "web_sources_ok": 43,
+    "web_sources_error": 6,
     "social_items": 0
   }
 }

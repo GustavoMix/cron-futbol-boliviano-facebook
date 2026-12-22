@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-22T03:04:24.661619Z",
+  "generated_at": "2026-12-22T11:04:00.500468Z",
   "policy": "datos vigentes; fases KO solo confirman clasificados cuando la serie ida/vuelta terminó; escudo real o bandera-país como fallback",
   "assets_policy": "club_logo > country_flag > none",
   "team_assets": {
@@ -567,7 +567,7 @@
         "source_name": "Wikipedia - División Profesional 2026",
         "scope": "bolivia",
         "competition": "division_profesional",
-        "scraped_at": "2026-12-22T03:03:02.437468Z",
+        "scraped_at": "2026-12-22T11:02:18.427469Z",
         "extra": {
           "header": [
             "Fecha",
@@ -4685,7 +4685,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-22T03:03:02.207216Z",
+        "scraped_at": "2026-12-22T11:02:18.049263Z",
         "source_id": "wikipedia_division_profesional",
         "source_name": "Wikipedia - División Profesional 2026",
         "source_type": "encyclopedia",
@@ -4995,7 +4995,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-22T03:01:47.462921Z",
+        "scraped_at": "2026-12-22T11:00:52.498445Z",
         "source_id": "promediosinfo_bolivia",
         "source_name": "Promedios Info - Liga Boliviana",
         "source_type": "aggregator",
@@ -5116,6 +5116,12 @@
             ],
             [
               "16",
+              "L. Figueroa (ABB)",
+              "8",
+              "1"
+            ],
+            [
+              "16",
               "J. Flores (Oriente Petrolero)",
               "8",
               "1"
@@ -5125,12 +5131,6 @@
               "Jeferson Rivas (Real Potosí)",
               "8",
               "3"
-            ],
-            [
-              "20",
-              "C. Algarañaz (Always Ready)",
-              "7",
-              "1"
             ]
           ],
           "logos": [
@@ -5152,9 +5152,9 @@
             "https://promediosinfo.com/imgs/min/3711.png",
             "https://promediosinfo.com/imgs/min/3706.png",
             "https://promediosinfo.com/imgs/min/3707.png",
+            "https://promediosinfo.com/imgs/min/17743.png",
             "https://promediosinfo.com/imgs/min/3707.png",
-            "https://promediosinfo.com/imgs/min/3708.png",
-            "https://promediosinfo.com/imgs/min/3700.png"
+            "https://promediosinfo.com/imgs/min/3708.png"
           ],
           "strong_standings": false,
           "row_groups": null,
@@ -5177,7 +5177,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-22T03:01:47.465197Z",
+        "scraped_at": "2026-12-22T11:00:52.502491Z",
         "source_id": "promediosinfo_bolivia",
         "source_name": "Promedios Info - Liga Boliviana",
         "source_type": "aggregator",
@@ -5235,62 +5235,62 @@
             ],
             [
               "9",
-              "J. Velásquez (Bolívar)",
+              "L. Figueroa (ABB)",
               "6"
             ],
             [
               "10",
-              "A. Torrico (Nacional Potosí)",
+              "J. Velásquez (Bolívar)",
               "6"
             ],
             [
               "11",
-              "H. Rojas (Real Potosí)",
+              "A. Torrico (Nacional Potosí)",
               "6"
             ],
             [
               "12",
-              "C. Melgar (Bolívar)",
+              "H. Rojas (Real Potosí)",
               "6"
             ],
             [
               "13",
-              "R. Hinojosa (Blooming)",
+              "C. Melgar (Bolívar)",
               "6"
             ],
             [
               "14",
-              "S. Torres (Independiente Petrolero)",
+              "R. Hinojosa (Blooming)",
               "6"
             ],
             [
               "15",
+              "S. Torres (Independiente Petrolero)",
+              "6"
+            ],
+            [
+              "16",
               "E. Triverio (Always Ready)",
               "5"
             ],
             [
-              "16",
+              "17",
               "Felipe Fajardo Juan (ABB)",
               "5"
             ],
             [
-              "17",
+              "18",
               "R. Matheus (Bolívar)",
               "5"
             ],
             [
-              "18",
+              "19",
               "L. Viviani (Aurora)",
               "5"
             ],
             [
-              "19",
-              "M. Núñez (Nacional Potosí)",
-              "5"
-            ],
-            [
               "20",
-              "J. Torrico (Aurora)",
+              "M. Núñez (Nacional Potosí)",
               "5"
             ]
           ],
@@ -5304,6 +5304,7 @@
             "https://promediosinfo.com/imgs/min/3700.png",
             "https://promediosinfo.com/imgs/min/3711.png",
             "https://promediosinfo.com/imgs/min/3637.png",
+            "https://promediosinfo.com/imgs/min/17743.png",
             "https://promediosinfo.com/imgs/min/3702.png",
             "https://promediosinfo.com/imgs/min/3706.png",
             "https://promediosinfo.com/imgs/min/3708.png",
@@ -5314,8 +5315,7 @@
             "https://promediosinfo.com/imgs/min/17743.png",
             "https://promediosinfo.com/imgs/min/3702.png",
             "https://promediosinfo.com/imgs/min/3637.png",
-            "https://promediosinfo.com/imgs/min/3706.png",
-            "https://promediosinfo.com/imgs/min/3637.png"
+            "https://promediosinfo.com/imgs/min/3706.png"
           ],
           "strong_standings": false,
           "row_groups": null,
@@ -5338,7 +5338,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-22T03:03:02.500341Z",
+        "scraped_at": "2026-12-22T11:02:18.530686Z",
         "source_id": "wikipedia_division_profesional",
         "source_name": "Wikipedia - División Profesional 2026",
         "source_type": "encyclopedia",
@@ -5618,7 +5618,7 @@
         "source_name": "Wikipedia - Copa Bolivia 2026",
         "scope": "bolivia",
         "competition": "copa_division_profesional",
-        "scraped_at": "2026-12-22T03:03:02.917982Z",
+        "scraped_at": "2026-12-22T11:02:19.108499Z",
         "extra": {
           "header": [
             "Fecha",
@@ -6804,7 +6804,7 @@
         "source_name": "Series — Serie A + Series — Serie B + Series — Serie C + Series — Serie D",
         "scope": "bolivia",
         "competition": "copa_division_profesional",
-        "scraped_at": "2026-12-22T03:03:02.861430Z",
+        "scraped_at": "2026-12-22T11:02:18.964944Z",
         "extra": {
           "rows": [
             [
@@ -7118,7 +7118,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-22T03:03:03.000384Z",
+        "scraped_at": "2026-12-22T11:02:19.241893Z",
         "source_id": "wikipedia_copa_bolivia",
         "source_name": "Wikipedia - Copa Bolivia 2026",
         "source_type": "encyclopedia",
@@ -7151,7 +7151,7 @@
         "source_name": "Wikipedia - Copa Libertadores 2026",
         "scope": "conmebol",
         "competition": "libertadores",
-        "scraped_at": "2026-12-22T03:03:04.411239Z",
+        "scraped_at": "2026-12-22T11:02:21.638540Z",
         "extra": {
           "header": [
             "Fecha",
@@ -7678,7 +7678,7 @@
         "source_name": "Wikipedia - Copa Libertadores 2026",
         "scope": "conmebol",
         "competition": "libertadores",
-        "scraped_at": "2026-12-22T03:03:04.411239Z",
+        "scraped_at": "2026-12-22T11:02:21.638540Z",
         "extra": {
           "rows": [
             [
@@ -8160,7 +8160,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-22T03:03:04.114816Z",
+        "scraped_at": "2026-12-22T11:02:21.109781Z",
         "source_id": "wikipedia_libertadores",
         "source_name": "Wikipedia - Copa Libertadores 2026",
         "source_type": "encyclopedia",
@@ -8223,7 +8223,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-22T03:03:04.124006Z",
+        "scraped_at": "2026-12-22T11:02:21.126529Z",
         "source_id": "wikipedia_libertadores",
         "source_name": "Wikipedia - Copa Libertadores 2026",
         "source_type": "encyclopedia",
@@ -8284,7 +8284,7 @@
         "source_name": "Wikipedia - Copa Libertadores 2026",
         "scope": "conmebol",
         "competition": "libertadores",
-        "scraped_at": "2026-12-22T03:03:04.411239Z",
+        "scraped_at": "2026-12-22T11:02:21.638540Z",
         "extra": {
           "rows": [
             [
@@ -8762,7 +8762,7 @@
         "source_name": "Grupo A + Grupo B + Grupo C + Grupo D + Grupo E + Grupo F + Grupo G + Grupo H",
         "scope": "conmebol",
         "competition": "libertadores",
-        "scraped_at": "2026-12-22T03:03:03.770372Z",
+        "scraped_at": "2026-12-22T11:02:20.499181Z",
         "extra": {
           "rows": [
             [
@@ -9280,7 +9280,7 @@
         "source_name": "Wikipedia - Copa Sudamericana 2026",
         "scope": "conmebol",
         "competition": "sudamericana",
-        "scraped_at": "2026-12-22T03:03:06.469784Z",
+        "scraped_at": "2026-12-22T11:02:24.659797Z",
         "extra": {
           "header": [
             "Fecha",
@@ -10079,7 +10079,7 @@
         "source_name": "Wikipedia - Copa Sudamericana 2026",
         "scope": "conmebol",
         "competition": "sudamericana",
-        "scraped_at": "2026-12-22T03:03:06.469784Z",
+        "scraped_at": "2026-12-22T11:02:24.659797Z",
         "extra": {
           "rows": [
             [
@@ -10561,7 +10561,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-22T03:03:05.981551Z",
+        "scraped_at": "2026-12-22T11:02:23.847714Z",
         "source_id": "wikipedia_sudamericana",
         "source_name": "Wikipedia - Copa Sudamericana 2026",
         "source_type": "encyclopedia",
@@ -10645,7 +10645,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-22T03:03:05.991690Z",
+        "scraped_at": "2026-12-22T11:02:23.865349Z",
         "source_id": "wikipedia_sudamericana",
         "source_name": "Wikipedia - Copa Sudamericana 2026",
         "source_type": "encyclopedia",
@@ -10718,7 +10718,7 @@
         "source_name": "Wikipedia - Copa Sudamericana 2026",
         "scope": "conmebol",
         "competition": "sudamericana",
-        "scraped_at": "2026-12-22T03:03:06.469784Z",
+        "scraped_at": "2026-12-22T11:02:24.659797Z",
         "extra": {
           "rows": [
             [
@@ -11196,7 +11196,7 @@
         "source_name": "Grupo A + Grupo B + Grupo C + Grupo D + Grupo E + Grupo F + Grupo G + Grupo H",
         "scope": "conmebol",
         "competition": "sudamericana",
-        "scraped_at": "2026-12-22T03:03:05.439368Z",
+        "scraped_at": "2026-12-22T11:02:22.921330Z",
         "extra": {
           "rows": [
             [
@@ -11718,7 +11718,7 @@
         "thumbnail_url": "",
         "media_type": "none",
         "published_at": null,
-        "scraped_at": "2026-12-22T03:02:17.544992Z",
+        "scraped_at": "2026-12-22T11:01:31.606857Z",
         "source_id": "lostiempos_deportes",
         "source_name": "Los Tiempos - Deportes",
         "source_type": "media",
@@ -11730,32 +11730,32 @@
         "extra": {
           "rows": [
             [
-              "1 Lara pide a Paz rectificar sus dichos sobre el consumo de fauna silvestre Ver más",
-              "2 Calendario lunar 2027 las mejores fechas para hacer crecer o fortalecer el cabello Ver más"
+              "1 Policía activa operativo tras robo de Bs 2,3 millones en la “boda del año” Ver más",
+              "2 Una bacteria del altiplano triplica el rendimiento de la quinua frente a la sequía Ver más"
             ],
             [
-              "3 Santa Cruz: Justicia dicta detención preventiva para ocho nuevos implicados en el ataque armado a una clínica Ver más",
-              "4 Cachuela Esperanza renace como patrimonio nacional Ver más"
+              "3 La Sociedad de Magistrados alerta que está en riesgo la independencia judicial Ver más",
+              "4 confraternización. La Orquesta Filarmónica de Cochabamba celebra su cierre de año 2026 Ver más"
             ],
             [
-              "5 Policía activa operativo tras robo de Bs 2,3 millones en la “boda del año” Ver más",
-              "6 Una bacteria del altiplano triplica el rendimiento de la quinua frente a la sequía Ver más"
+              "5 2026: Bolivia puede batir el récord de exportaciones con $us 14 mil millones Ver más",
+              "6 Navidad, tres recetas caseras y dos bebidas sin alcohol para compartir en familia Ver más"
             ],
             [
-              "7 La Sociedad de Magistrados alerta que está en riesgo la independencia judicial Ver más",
-              "8 confraternización. La Orquesta Filarmónica de Cochabamba celebra su cierre de año 2026 Ver más"
+              "7 Proyecto “Aprendamos a Leer” fortalece la comprensión lectora en 21 unidades educativas de Cochabamba Ver más",
+              "8 Loza prioriza proyectos de agua, huertos y protección de los ríos en el trópico Ver más"
             ],
             [
-              "9 2026: Bolivia puede batir el récord de exportaciones con $us 14 mil millones Ver más",
-              "10 Navidad, tres recetas caseras y dos bebidas sin alcohol para compartir en familia Ver más"
+              "9 Impuestos actualiza importes tributarios y facilita la planificación de los contribuyentes Ver más",
+              "10 Convocatoria UCB Ver más"
             ]
           ],
           "logos": [
-            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/19/lara_conferencia.jpg?itok=-YVTUdwl",
-            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/20/935411615_1134776032791591_3009572028495827951_n_1.jpg?itok=UHCn1uF9",
             "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/21/2_p_1_faraon_producciones_0.jpg?itok=_OCOQLg_",
             "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/21/3_p_1_rrss.jpg?itok=hk1OTgew",
-            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/21/1_eco_1_abi.jpg?itok=4NdTybyp"
+            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/21/1_eco_1_abi.jpg?itok=4NdTybyp",
+            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/21/fundacion_1.jpg?itok=JXej0UPE",
+            "https://www.lostiempos.com/sites/default/files/styles/noticia_home_tipo_3/public/media_imagen/2026/12/21/impuestos_aeropuertos_ed_va.jpg?itok=CQpqEeBo"
           ],
           "strong_standings": false,
           "row_groups": null,

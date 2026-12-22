@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-21T21:34:09.788655Z",
+  "generated_at": "2026-12-22T03:04:45.846718Z",
   "architecture": "3 Facebook groups + 1 web group; feed editorial + fases KO verificadas por serie completa",
   "facebook_groups": [
     {
@@ -24,23 +24,19 @@
   ],
   "totals": {
     "facebook_items": 0,
-    "web_latest_items": 200,
-    "app_feed_items": 190
+    "web_latest_items": 199,
+    "app_feed_items": 218
   },
   "web": {
-    "generated_at": "2026-12-21T21:34:09.648054Z",
+    "generated_at": "2026-12-22T03:04:45.717684Z",
     "totals": {
-      "items_before_filter": 817,
-      "items_after_filter_dedupe": 574,
-      "web_sources_ok": 43,
-      "web_sources_error": 6,
+      "items_before_filter": 904,
+      "items_after_filter_dedupe": 642,
+      "web_sources_ok": 45,
+      "web_sources_error": 4,
       "social_items": 0
     },
     "errors": [
-      {
-        "source": "oxigeno_deportes",
-        "error": "ConnectTimeout: HTTPSConnectionPool(host='oxigeno.bo', port=443): Max retries exceeded with url: /categorias/deportes/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='oxigeno.bo', port=443) at 0x7f9be3396cc0>, 'Connection to oxigeno.bo timed out. (connect timeout=25)'))"
-      },
       {
         "source": "atb_deportes",
         "error": "HTTPError: 404 Client Error: Not Found for url: https://www.atb.com.bo/categoria/deportes/"
@@ -48,10 +44,6 @@
       {
         "source": "conmebol_eliminatorias",
         "error": "HTTPError: 404 Client Error: Not Found for url: https://www.conmebol.com/eliminatorias/"
-      },
-      {
-        "source": "as_futbol",
-        "error": "HTTPError: 403 Client Error: Forbidden for url: https://as.com/futbol/"
       },
       {
         "source": "foxsports_latam",

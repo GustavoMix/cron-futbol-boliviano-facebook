@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-22T23:44:08.640043Z",
+  "generated_at": "2026-12-23T05:00:02.798196Z",
   "timezone": "America/La_Paz",
   "ranking_policy": {
     "news_social": "72% frescura + 28% autoridad de fuente",
@@ -9,7 +9,7 @@
   },
   "files": {
     "bolivia.json": {
-      "items": 353
+      "items": 354
     },
     "conmebol.json": {
       "items": 100
@@ -27,7 +27,7 @@
       "items": 0
     },
     "app_feed.json": {
-      "items": 216
+      "items": 214
     },
     "current_tables.json": {
       "items": 0
@@ -296,7 +296,7 @@
       "id": "marca_futbol",
       "name": "Marca - Fútbol",
       "ok": true,
-      "items": 71
+      "items": 70
     },
     {
       "id": "as_futbol",
@@ -344,8 +344,8 @@
     }
   ],
   "totals": {
-    "items_before_filter": 883,
-    "items_after_filter_dedupe": 616,
+    "items_before_filter": 882,
+    "items_after_filter_dedupe": 617,
     "web_sources_ok": 45,
     "web_sources_error": 4,
     "social_items": 0

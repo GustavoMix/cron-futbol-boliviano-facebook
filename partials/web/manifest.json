@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-25T17:14:14.657098Z",
+  "generated_at": "2026-12-25T22:34:26.607523Z",
   "timezone": "America/La_Paz",
   "ranking_policy": {
     "news_social": "72% frescura + 28% autoridad de fuente",
@@ -9,13 +9,13 @@
   },
   "files": {
     "bolivia.json": {
-      "items": 351
+      "items": 352
     },
     "conmebol.json": {
       "items": 100
     },
     "internacional.json": {
-      "items": 168
+      "items": 166
     },
     "social.json": {
       "items": 0
@@ -27,7 +27,7 @@
       "items": 0
     },
     "app_feed.json": {
-      "items": 210
+      "items": 207
     },
     "current_tables.json": {
       "items": 0
@@ -314,7 +314,7 @@
       "id": "goal_espanol",
       "name": "Goal.com (español)",
       "ok": true,
-      "items": 40
+      "items": 39
     },
     {
       "id": "foxsports_latam",
@@ -344,8 +344,8 @@
     }
   ],
   "totals": {
-    "items_before_filter": 886,
-    "items_after_filter_dedupe": 619,
+    "items_before_filter": 885,
+    "items_after_filter_dedupe": 618,
     "web_sources_ok": 45,
     "web_sources_error": 4,
     "social_items": 0

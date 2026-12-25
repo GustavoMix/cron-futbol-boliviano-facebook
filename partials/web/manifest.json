@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-25T09:58:54.065352Z",
+  "generated_at": "2026-12-25T17:14:14.657098Z",
   "timezone": "America/La_Paz",
   "ranking_policy": {
     "news_social": "72% frescura + 28% autoridad de fuente",
@@ -9,7 +9,7 @@
   },
   "files": {
     "bolivia.json": {
-      "items": 348
+      "items": 351
     },
     "conmebol.json": {
       "items": 100
@@ -27,7 +27,7 @@
       "items": 0
     },
     "app_feed.json": {
-      "items": 200
+      "items": 210
     },
     "current_tables.json": {
       "items": 0
@@ -188,13 +188,13 @@
       "id": "larazon_futbol_boliviano",
       "name": "La Razón - Fútbol Profesional Boliviano",
       "ok": true,
-      "items": 71
+      "items": 72
     },
     {
       "id": "vision360_futbol_boliviano",
       "name": "Visión 360 - Fútbol Boliviano",
       "ok": true,
-      "items": 34
+      "items": 35
     },
     {
       "id": "oxigeno_deportes",
@@ -314,7 +314,7 @@
       "id": "goal_espanol",
       "name": "Goal.com (español)",
       "ok": true,
-      "items": 39
+      "items": 40
     },
     {
       "id": "foxsports_latam",
@@ -344,8 +344,8 @@
     }
   ],
   "totals": {
-    "items_before_filter": 883,
-    "items_after_filter_dedupe": 616,
+    "items_before_filter": 886,
+    "items_after_filter_dedupe": 619,
     "web_sources_ok": 45,
     "web_sources_error": 4,
     "social_items": 0

@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-25T02:14:36.678978Z",
+  "generated_at": "2026-12-25T09:58:54.198371Z",
   "architecture": "3 Facebook groups + 1 web group; feed editorial + fases KO verificadas por serie completa",
   "facebook_groups": [
     {
@@ -28,10 +28,10 @@
     "app_feed_items": 200
   },
   "web": {
-    "generated_at": "2026-12-25T02:14:36.502208Z",
+    "generated_at": "2026-12-25T09:58:54.065352Z",
     "totals": {
       "items_before_filter": 883,
-      "items_after_filter_dedupe": 615,
+      "items_after_filter_dedupe": 616,
       "web_sources_ok": 45,
       "web_sources_error": 4,
       "social_items": 0

@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-25T22:34:26.607523Z",
+  "generated_at": "2026-12-26T02:50:29.213419Z",
   "timezone": "America/La_Paz",
   "ranking_policy": {
     "news_social": "72% frescura + 28% autoridad de fuente",
@@ -9,13 +9,13 @@
   },
   "files": {
     "bolivia.json": {
-      "items": 352
+      "items": 353
     },
     "conmebol.json": {
       "items": 100
     },
     "internacional.json": {
-      "items": 166
+      "items": 180
     },
     "social.json": {
       "items": 0
@@ -27,7 +27,7 @@
       "items": 0
     },
     "app_feed.json": {
-      "items": 207
+      "items": 215
     },
     "current_tables.json": {
       "items": 0
@@ -290,7 +290,7 @@
       "id": "espn_futbol",
       "name": "ESPN - Fútbol",
       "ok": true,
-      "items": 0
+      "items": 18
     },
     {
       "id": "marca_futbol",
@@ -344,8 +344,8 @@
     }
   ],
   "totals": {
-    "items_before_filter": 885,
-    "items_after_filter_dedupe": 618,
+    "items_before_filter": 903,
+    "items_after_filter_dedupe": 633,
     "web_sources_ok": 45,
     "web_sources_error": 4,
     "social_items": 0

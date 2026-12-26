@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-26T16:06:00.479763Z",
+  "generated_at": "2026-12-26T20:42:06.908746Z",
   "architecture": "3 Facebook groups + 1 web group; feed editorial + fases KO verificadas por serie completa",
   "facebook_groups": [
     {
@@ -24,38 +24,26 @@
   ],
   "totals": {
     "facebook_items": 0,
-    "web_latest_items": 193,
-    "app_feed_items": 159
+    "web_latest_items": 200,
+    "app_feed_items": 210
   },
   "web": {
-    "generated_at": "2026-12-26T16:06:00.334651Z",
+    "generated_at": "2026-12-26T20:42:06.801533Z",
     "totals": {
-      "items_before_filter": 753,
-      "items_after_filter_dedupe": 517,
-      "web_sources_ok": 42,
-      "web_sources_error": 7,
+      "items_before_filter": 884,
+      "items_after_filter_dedupe": 620,
+      "web_sources_ok": 45,
+      "web_sources_error": 4,
       "social_items": 0
     },
     "errors": [
-      {
-        "source": "larazon_futbol_boliviano",
-        "error": "HTTPError: 403 Client Error: Forbidden for url: https://larazon.bo/categoria/marcas/futbol-profesional-boliviano/"
-      },
       {
         "source": "atb_deportes",
         "error": "HTTPError: 404 Client Error: Not Found for url: https://www.atb.com.bo/categoria/deportes/"
       },
       {
-        "source": "redpat_deportes",
-        "error": "ReadTimeout: HTTPSConnectionPool(host='www.redpat.tv', port=443): Read timed out. (read timeout=25)"
-      },
-      {
         "source": "conmebol_eliminatorias",
         "error": "HTTPError: 404 Client Error: Not Found for url: https://www.conmebol.com/eliminatorias/"
-      },
-      {
-        "source": "as_futbol",
-        "error": "HTTPError: 403 Client Error: Forbidden for url: https://as.com/futbol/"
       },
       {
         "source": "foxsports_latam",

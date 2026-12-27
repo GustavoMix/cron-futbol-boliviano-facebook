@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-27T19:30:21.979035Z",
+  "generated_at": "2026-12-27T23:33:04.829401Z",
   "timezone": "America/La_Paz",
   "ranking_policy": {
     "news_social": "72% frescura + 28% autoridad de fuente",
@@ -9,7 +9,7 @@
   },
   "files": {
     "bolivia.json": {
-      "items": 355
+      "items": 354
     },
     "conmebol.json": {
       "items": 100
@@ -27,7 +27,7 @@
       "items": 0
     },
     "app_feed.json": {
-      "items": 203
+      "items": 214
     },
     "current_tables.json": {
       "items": 0
@@ -345,7 +345,7 @@
   ],
   "totals": {
     "items_before_filter": 886,
-    "items_after_filter_dedupe": 622,
+    "items_after_filter_dedupe": 621,
     "web_sources_ok": 45,
     "web_sources_error": 4,
     "social_items": 0

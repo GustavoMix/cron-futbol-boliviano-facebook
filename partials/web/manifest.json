@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-27T00:25:46.250916Z",
+  "generated_at": "2026-12-27T06:56:19.784808Z",
   "timezone": "America/La_Paz",
   "ranking_policy": {
     "news_social": "72% frescura + 28% autoridad de fuente",
@@ -9,13 +9,13 @@
   },
   "files": {
     "bolivia.json": {
-      "items": 294
+      "items": 354
     },
     "conmebol.json": {
       "items": 100
     },
     "internacional.json": {
-      "items": 183
+      "items": 168
     },
     "social.json": {
       "items": 0
@@ -27,7 +27,7 @@
       "items": 0
     },
     "app_feed.json": {
-      "items": 186
+      "items": 212
     },
     "current_tables.json": {
       "items": 0
@@ -134,7 +134,7 @@
       "id": "unitel_atodo_deporte",
       "name": "Unitel - A Todo Deporte",
       "ok": true,
-      "items": 14
+      "items": 13
     },
     {
       "id": "unitel_division_profesional",
@@ -187,8 +187,8 @@
     {
       "id": "larazon_futbol_boliviano",
       "name": "La Razón - Fútbol Profesional Boliviano",
-      "ok": false,
-      "items": 0
+      "ok": true,
+      "items": 70
     },
     {
       "id": "vision360_futbol_boliviano",
@@ -290,7 +290,7 @@
       "id": "espn_futbol",
       "name": "ESPN - Fútbol",
       "ok": true,
-      "items": 19
+      "items": 0
     },
     {
       "id": "marca_futbol",
@@ -331,10 +331,6 @@
   ],
   "errors": [
     {
-      "source": "larazon_futbol_boliviano",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://larazon.bo/categoria/marcas/futbol-profesional-boliviano/"
-    },
-    {
       "source": "atb_deportes",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://www.atb.com.bo/categoria/deportes/"
     },
@@ -348,10 +344,10 @@
     }
   ],
   "totals": {
-    "items_before_filter": 835,
-    "items_after_filter_dedupe": 577,
-    "web_sources_ok": 44,
-    "web_sources_error": 5,
+    "items_before_filter": 885,
+    "items_after_filter_dedupe": 622,
+    "web_sources_ok": 45,
+    "web_sources_error": 4,
     "social_items": 0
   }
 }

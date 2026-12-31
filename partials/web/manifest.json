@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-31T16:04:36.319527Z",
+  "generated_at": "2026-12-31T22:35:45.544805Z",
   "timezone": "America/La_Paz",
   "ranking_policy": {
     "news_social": "72% frescura + 28% autoridad de fuente",
@@ -15,7 +15,7 @@
       "items": 100
     },
     "internacional.json": {
-      "items": 161
+      "items": 160
     },
     "social.json": {
       "items": 0
@@ -27,7 +27,7 @@
       "items": 0
     },
     "app_feed.json": {
-      "items": 204
+      "items": 201
     },
     "current_tables.json": {
       "items": 0
@@ -194,7 +194,7 @@
       "id": "vision360_futbol_boliviano",
       "name": "Visión 360 - Fútbol Boliviano",
       "ok": true,
-      "items": 39
+      "items": 40
     },
     {
       "id": "oxigeno_deportes",
@@ -302,7 +302,7 @@
       "id": "as_futbol",
       "name": "AS.com - Fútbol",
       "ok": true,
-      "items": 51
+      "items": 52
     },
     {
       "id": "ole_futbol_internacional",
@@ -336,7 +336,7 @@
     },
     {
       "source": "abi_deportes",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='abi.bo', port=443): Max retries exceeded with url: /category/noticas/deporte/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='abi.bo', port=443) at 0x7f40f0c990a0>, 'Connection to abi.bo timed out. (connect timeout=25)'))"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='abi.bo', port=443): Max retries exceeded with url: /category/noticas/deporte/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='abi.bo', port=443) at 0x7f4375735fa0>, 'Connection to abi.bo timed out. (connect timeout=25)'))"
     },
     {
       "source": "conmebol_eliminatorias",
@@ -348,8 +348,8 @@
     }
   ],
   "totals": {
-    "items_before_filter": 878,
-    "items_after_filter_dedupe": 608,
+    "items_before_filter": 880,
+    "items_after_filter_dedupe": 607,
     "web_sources_ok": 44,
     "web_sources_error": 5,
     "social_items": 0

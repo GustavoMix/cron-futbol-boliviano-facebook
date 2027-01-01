@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2027-01-01T03:37:56.955111Z",
+  "generated_at": "2027-01-01T12:16:24.001801Z",
   "timezone": "America/La_Paz",
   "ranking_policy": {
     "news_social": "72% frescura + 28% autoridad de fuente",
@@ -9,13 +9,13 @@
   },
   "files": {
     "bolivia.json": {
-      "items": 334
+      "items": 346
     },
     "conmebol.json": {
       "items": 100
     },
     "internacional.json": {
-      "items": 160
+      "items": 159
     },
     "social.json": {
       "items": 0
@@ -27,7 +27,7 @@
       "items": 0
     },
     "app_feed.json": {
-      "items": 189
+      "items": 205
     },
     "current_tables.json": {
       "items": 0
@@ -199,8 +199,8 @@
     {
       "id": "oxigeno_deportes",
       "name": "Oxígeno - Deportes",
-      "ok": false,
-      "items": 0
+      "ok": true,
+      "items": 12
     },
     {
       "id": "atb_deportes",
@@ -302,7 +302,7 @@
       "id": "as_futbol",
       "name": "AS.com - Fútbol",
       "ok": true,
-      "items": 52
+      "items": 51
     },
     {
       "id": "ole_futbol_internacional",
@@ -331,16 +331,12 @@
   ],
   "errors": [
     {
-      "source": "oxigeno_deportes",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='oxigeno.bo', port=443): Max retries exceeded with url: /categorias/deportes/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='oxigeno.bo', port=443) at 0x7f6a5620b2f0>, 'Connection to oxigeno.bo timed out. (connect timeout=25)'))"
-    },
-    {
       "source": "atb_deportes",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://www.atb.com.bo/categoria/deportes/"
     },
     {
       "source": "abi_deportes",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='abi.bo', port=443): Max retries exceeded with url: /category/noticas/deporte/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='abi.bo', port=443) at 0x7f6a55af0fe0>, 'Connection to abi.bo timed out. (connect timeout=25)'))"
+      "error": "ConnectionError: HTTPSConnectionPool(host='abi.bo', port=443): Max retries exceeded with url: /category/noticas/deporte/ (Caused by NameResolutionError(\"HTTPSConnection(host='abi.bo', port=443): Failed to resolve 'abi.bo' ([Errno -3] Temporary failure in name resolution)\"))"
     },
     {
       "source": "conmebol_eliminatorias",
@@ -352,10 +348,10 @@
     }
   ],
   "totals": {
-    "items_before_filter": 868,
-    "items_after_filter_dedupe": 594,
-    "web_sources_ok": 43,
-    "web_sources_error": 6,
+    "items_before_filter": 879,
+    "items_after_filter_dedupe": 605,
+    "web_sources_ok": 44,
+    "web_sources_error": 5,
     "social_items": 0
   }
 }

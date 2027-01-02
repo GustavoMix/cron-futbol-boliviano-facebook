@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2027-01-02T01:53:20.527427Z",
+  "generated_at": "2027-01-02T08:54:11.452689Z",
   "timezone": "America/La_Paz",
   "ranking_policy": {
     "news_social": "72% frescura + 28% autoridad de fuente",
@@ -27,7 +27,7 @@
       "items": 0
     },
     "app_feed.json": {
-      "items": 202
+      "items": 198
     },
     "current_tables.json": {
       "items": 0
@@ -296,7 +296,7 @@
       "id": "marca_futbol",
       "name": "Marca - Fútbol",
       "ok": true,
-      "items": 70
+      "items": 69
     },
     {
       "id": "as_futbol",
@@ -348,7 +348,7 @@
     }
   ],
   "totals": {
-    "items_before_filter": 879,
+    "items_before_filter": 878,
     "items_after_filter_dedupe": 609,
     "web_sources_ok": 44,
     "web_sources_error": 5,
